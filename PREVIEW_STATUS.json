@@ -12,9 +12,9 @@
   "browser_validation": "not run",
   "policy": "This is a preserved cumulative preview; do not replace it with a divergent build. Future candidates must be generated from the authoritative source, carry exact source commit and artifact checksum, and be reviewed before promotion. No real data, backend or credentials.",
   "latest_candidate": {
-    "revision": "R157-C08.03",
-    "entrypoint": "candidates/R157-C08.03.html",
-    "manifest": "candidates/R157-C08.03.json",
+    "revision": "R157-C08.04",
+    "entrypoint": "candidates/R157-C08.04.html",
+    "manifest": "candidates/R157-C08.04.json",
     "status": "AWAITING_APPROVAL"
   }
 }

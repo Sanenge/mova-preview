@@ -1,0 +1,27 @@
+{
+  "schema_version": 1,
+  "revision": "R157-C08.04",
+  "status": "AWAITING_APPROVAL",
+  "entrypoint": "candidates/R157-C08.04.html",
+  "source_commit": "c6d9a3e503193d59f91eb6f76a2622ac31b80b2a",
+  "source_path": "docs/reconciliation/c08-04",
+  "source_type": "temporary visual reconciliation derivative of R157",
+  "baseline_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "baseline_blob": "077d63dc83ca50cca6de28f8292db99a1d81e8e1",
+  "html_blob": "4fe30aa9e44a618db0138c7e07924b1142c24a89",
+  "validation": {
+    "static": "C08.03 reconstructed exactly from source; C08.04 built from same baseline; scoped edits",
+    "browser": "not_run",
+    "reason": "WESLEY offline; external DNS unavailable in local container"
+  },
+  "changes": [
+    "existing panel card fixed in desktop right column",
+    "native sectionnav scrollbar hidden; only matrix rows scroll at normal desktop height",
+    "mobile unchanged; short desktop fallback"
+  ],
+  "approval": null,
+  "limits": [
+    "official modular integration and parity pending",
+    "no real authorization"
+  ]
+}
