@@ -1,0 +1,39 @@
+{
+  "schema_version": 1,
+  "revision": "R157-C08.02",
+  "status": "AWAITING_APPROVAL",
+  "entrypoint": "candidates/R157-C08.02.html",
+  "source_commit": "0bcd52765fa5fdf07c286973a61cf04984c55c61",
+  "source_path": "docs/reconciliation/c08-02",
+  "source_type": "temporary visual reconciliation derivative of R157",
+  "baseline_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "baseline_blob": "077d63dc83ca50cca6de28f8292db99a1d81e8e1",
+  "html_blob": "26e6e82bc34522112bc0b86a890da037bc7eb957",
+  "html_sha256": "604aa0bc5c9573d2fd002374305dab657602a29c147e84ddc7734ea2c736261d",
+  "html_bytes": 3512604,
+  "validation": {
+    "widths": [
+      320,
+      390,
+      1280
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "passed": 6,
+    "failed": 0,
+    "page_errors": 0,
+    "scope": "targeted role editor journey and overflow, not full app parity"
+  },
+  "changes": [
+    "shared R157 dialog, type scale, field, checkbox and controls",
+    "desktop matrix and R43 rail",
+    "mobile segmented cards and centered destination tabs"
+  ],
+  "approval": null,
+  "limits": [
+    "no modular integration or production authorization",
+    "reference root unchanged"
+  ]
+}
