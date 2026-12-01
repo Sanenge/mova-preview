@@ -1,0 +1,40 @@
+{
+  "schema_version": 1,
+  "revision": "R157-C08.03",
+  "status": "AWAITING_APPROVAL",
+  "entrypoint": "candidates/R157-C08.03.html",
+  "source_commit": "3dd6382bda5488f09a339e8c2a3eb35d9f471168",
+  "source_path": "docs/reconciliation/c08-03",
+  "source_type": "temporary visual reconciliation derivative of R157",
+  "baseline_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "baseline_blob": "077d63dc83ca50cca6de28f8292db99a1d81e8e1",
+  "html_blob": "5cc903761965e9fa60558ad2eae89a72c7ff172d",
+  "html_sha256": "4833a8874397a82735cb7e1eb8ae9b0eee239e472ddb4de7fe8ba7841ad47b32",
+  "html_bytes": 3512178,
+  "validation": {
+    "widths": [
+      320,
+      390,
+      1280
+    ],
+    "themes": [
+      "light",
+      "dark"
+    ],
+    "passed": 6,
+    "failed": 0,
+    "page_errors": 0,
+    "scope": "targeted role editor journey and overflow, not full app parity"
+  },
+  "changes": [
+    "actual shared sectionnav form shell and active state",
+    "identification in content column",
+    "lighter matrix surfaces and quiet header",
+    "compact navigation and mobile tabs"
+  ],
+  "approval": null,
+  "limits": [
+    "no modular integration or production authorization",
+    "reference root unchanged"
+  ]
+}
