@@ -1,0 +1,49 @@
+{
+  "schema_version": 1,
+  "revision": "R158-C08.04",
+  "status": "AWAITING_APPROVAL",
+  "entrypoint": "candidates/R158-C08.04.html",
+  "source_commit": "74d7df8fd112751c1ba15696883206e6486d46c4",
+  "source_path": "docs/reconciliation/r158-c08-04",
+  "source_type": "temporary visual reconciliation derivative; not modular parity",
+  "baseline_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "r158_commit": "a755a2d5760a5c2e237fd60688c22665bc72c6bf",
+  "c08_commit": "dd8846d75b3906179dfb86d15db633dc2823f454",
+  "html_blob": "50175a3fd27d28ddd729c3514f1158c64b6a944f",
+  "html_sha256": "7d4289ffb94ef509be2b8b4444701e8a0f37c6222988e38df998123c45b918d3",
+  "html_bytes": 3515029,
+  "validation": {
+    "role_editor": {
+      "passed": 6,
+      "widths": [
+        320,
+        390,
+        1280
+      ],
+      "themes": [
+        "light",
+        "dark"
+      ]
+    },
+    "documents": {
+      "passed": 2,
+      "widths": [
+        390,
+        1280
+      ],
+      "scope": "storage search empty state and gallery shared controls"
+    },
+    "page_errors": 0,
+    "full_app_parity": "not_tested"
+  },
+  "changes": [
+    "R158 document and communication changes recovered, six non-overlapping hunks applied",
+    "C08.04 fixed identification panel and permission matrix preserved"
+  ],
+  "approval": null,
+  "limits": [
+    "No real authorization or backend",
+    "Modular integration and full regression pending",
+    "Group history and permanent deletion changes recovered but not specifically browser-tested"
+  ]
+}
