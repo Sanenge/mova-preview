@@ -1,0 +1,14 @@
+{
+  "schema_version": 1,
+  "revision": "R157 D16",
+  "entrypoint": "index.html",
+  "html_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "html_blob_sha": "077d63dc83ca50cca6de28f8292db99a1d81e8e1",
+  "html_size_bytes": 3498587,
+  "mode": "offline demonstration",
+  "status": "RECONCILIATION_REFERENCE",
+  "source_parity": "unverified",
+  "approval": "not recorded for this reconciliation baseline",
+  "browser_validation": "not run",
+  "policy": "This is a preserved cumulative preview; do not replace it with a divergent build. Future candidates must be generated from the authoritative source, carry exact source commit and artifact checksum, and be reviewed before promotion. No real data, backend or credentials."
+}
