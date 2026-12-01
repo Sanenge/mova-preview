@@ -1,0 +1,31 @@
+{
+  "schema_version": 1,
+  "revision": "R157-C08.01",
+  "status": "CANDIDATE_AWAITING_VISUAL_REVIEW",
+  "entrypoint": "candidates/R157-C08.01.html",
+  "baseline_commit": "b5846940cffe55a1728bb42b0142380ccdf45302",
+  "baseline_blob": "077d63dc83ca50cca6de28f8292db99a1d81e8e1",
+  "html_blob": "2990662900547b84fb41b60e20296907725ee453",
+  "source_type": "temporary visual reconciliation derivative of R157; not compiled from V29.55 source",
+  "approval": null,
+  "validation": {
+    "isolated_checks": [
+      "legacy view/edit/approve preserved",
+      "new action defaults off",
+      "new group denied by default",
+      "view removal clears child actions",
+      "dependent action enables view",
+      "all page actions apply",
+      "saved granular settings reopen",
+      "unrecognized action cannot be added",
+      "legacy fallback conservative",
+      "other module unchanged",
+      "modified main script parses"
+    ],
+    "full_browser": "not_run"
+  },
+  "limits": [
+    "offline UI profile editor only; no login or enforcement in preview",
+    "official modular integration and full parity pending"
+  ]
+}
