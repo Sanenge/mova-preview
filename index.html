@@ -9264,6 +9264,11 @@ function movaDocCategoryPicker(onPick){let owner=company,l=openDialog('Categoria
 #main :is(.bp03-items,.mova146-items)[data-d14-active] :is(.bp03-group-body,.group-body){padding-inline:0!important;min-width:0}
 #main :is(.bp03-items,.mova146-items)[data-d14-active] :is(.bp02-head,.mova146-item-head){border-radius:20px 20px 6px 6px!important}
 }
+/* D14C2 — Table Design System: surface belongs to cells, never the square header behind them. */
+@media screen {
+:is(#main,.dialog) table.mt-table>thead,
+:is(#main,.dialog) table.mt-table>thead>tr{background:transparent!important}
+}
 </style>
 <script id="mova-d14-columns-js">
 /* D14 · Personalização central de colunas (desktop). Presentation only. */
