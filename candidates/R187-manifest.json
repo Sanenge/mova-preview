@@ -1,0 +1,27 @@
+{
+  "revision": "R187",
+  "parent_revision": "R186",
+  "parent_preview_commit": "2b4d29ae623527d074fa41f0844c930dbff01b45",
+  "parent_html_sha256": "33e889325ecde2a2403b5f31b6b6a78c254235136a4865ba3968f4dc54d9e63f",
+  "entrypoint": "candidates/R187-finance-evidence.html",
+  "sha256": "f321b9f2819e1baaee33927bc667736f2243ddea6fcd02dfc4afafe554da8d10",
+  "bytes": 3785221,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "16 desktop geometry checks at 1280x900 dark and 1280x720 light; simulated payment and receipt via real Pix selector, review and confirmation; internal proof and history linkage; no page errors",
+  "evidence": "candidates/R187-validation.json",
+  "changes": [
+    "Correct receipt-specific field and review labels",
+    "Shared fixed summary for confirmation, internal proof and settlement history",
+    "Segmented semantic rows and compact layout",
+    "Independent scroll of proof list with search fixed",
+    "Print overflow override"
+  ],
+  "limitations": [
+    "Mobile and print verification not completed",
+    "Non-settlement proof variants and batch settlements not individually tested",
+    "All transactions tested in isolated demonstration browser, not actual banking",
+    "Full application regression and source parity to production not established"
+  ],
+  "next": "Continue from R187 HTML; validate mobile, print, batch and installment workflows; review bank reconciliation and extracts, then financial rules and integrations. Preserve R186 fixed tabs."
+}

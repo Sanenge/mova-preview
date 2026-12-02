@@ -1,0 +1,818 @@
+[
+  {
+    "case": "receita-review",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Resumo do recebimento"
+  },
+  {
+    "case": "receita-proof",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Comprovante de registro"
+  },
+  {
+    "case": "receita-history",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        145,
+        280,
+        249
+      ],
+      [
+        160,
+        71,
+        959,
+        74
+      ],
+      [
+        160,
+        760,
+        959,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        145,
+        280,
+        249
+      ],
+      [
+        160,
+        71,
+        959,
+        74
+      ],
+      [
+        160,
+        760,
+        959,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Recebimento"
+  },
+  {
+    "case": "receita-conference",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        209,
+        280,
+        274
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        209,
+        280,
+        274
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Conferência do lançamento"
+  },
+  {
+    "case": "despesa-review",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Resumo do pagamento"
+  },
+  {
+    "case": "despesa-proof",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        148,
+        280,
+        243
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        748,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Comprovante de registro"
+  },
+  {
+    "case": "despesa-history",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        144,
+        280,
+        249
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        144,
+        280,
+        249
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Pagamento"
+  },
+  {
+    "case": "despesa-conference",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        209,
+        280,
+        274
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        209,
+        280,
+        274
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Conferência do lançamento"
+  },
+  {
+    "case": "receita-review",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Resumo do recebimento"
+  },
+  {
+    "case": "receita-proof",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Comprovante de registro"
+  },
+  {
+    "case": "receita-history",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        98,
+        280,
+        249
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        98,
+        280,
+        249
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Recebimento"
+  },
+  {
+    "case": "receita-conference",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        152,
+        280,
+        273
+      ],
+      [
+        160,
+        25,
+        959,
+        74
+      ],
+      [
+        160,
+        626,
+        959,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        152,
+        280,
+        273
+      ],
+      [
+        160,
+        25,
+        959,
+        74
+      ],
+      [
+        160,
+        626,
+        959,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Conferência do lançamento"
+  },
+  {
+    "case": "despesa-review",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Resumo do pagamento"
+  },
+  {
+    "case": "despesa-proof",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "after": [
+      [
+        184,
+        102,
+        280,
+        243
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        614,
+        960,
+        82
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Comprovante de registro"
+  },
+  {
+    "case": "despesa-history",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        98,
+        280,
+        249
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        98,
+        280,
+        249
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Pagamento"
+  },
+  {
+    "case": "despesa-conference",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        184,
+        151,
+        280,
+        274
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        151,
+        280,
+        274
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "title": "Conferência do lançamento"
+  }
+]
