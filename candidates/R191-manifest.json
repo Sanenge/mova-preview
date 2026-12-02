@@ -1,0 +1,27 @@
+{
+  "revision": "R191",
+  "parent_revision": "R190",
+  "parent_preview_commit": "cd7a08f9cf0ef4aef786d68a272d0fe039902ebc",
+  "parent_html_sha256": "3f5246d6e0e6085c2ed92c286f00bf50cc6b9726f53906673f28da809cb8a8e6",
+  "entrypoint": "candidates/R191-bank-architecture.html",
+  "sha256": "e773f3583f463957f9ea7d43eb12f8ee0a563514b265e967b06a52d0203e0ea4",
+  "bytes": 3804835,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "14 checks across desktop and mobile: account landing, general movements, account scope, reconciliation actions, method dialog, retained settings and return navigation; no uncaught page errors",
+  "evidence": "candidates/R191-validation.json",
+  "changes": [
+    "Separate account overview from general ledger movement view",
+    "Distinguish internal registered balances from live bank balance",
+    "Show active/inactive account status independently of unmatched internal movements",
+    "Show import statement as primary action when no statement is available",
+    "Count remaining partially reconciled statements as pending",
+    "Separate reconciliation methods from import and connection settings"
+  ],
+  "limitations": [
+    "Navigation smoke tests and captures only, not full bank regression",
+    "Bank forms, confirmation/proof windows, batch allocation UI, statement imports and historic movements require next detailed rounds",
+    "No live banking, external fiscal or multiuser integration; no production source parity established"
+  ],
+  "next": "R192: audit every bank dialog and harmonize bank-account registration, transfer, adjustment, connection, statement import and movement detail with native R186/R187 fixed geometry and semantic sections. R193: bank movement/statement workflows and terminology; R194 reconciliation partial/batch/import/history; R195 integrated bank validation. Re-evaluate scope from actual issues."
+}

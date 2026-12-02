@@ -1,0 +1,47 @@
+{
+  "cycle": "BANKING",
+  "base": "R191",
+  "findings": [
+    {
+      "id": "B01",
+      "status": "implemented",
+      "finding": "Account overview and general movements compete for the same page"
+    },
+    {
+      "id": "B02",
+      "status": "implemented",
+      "finding": "Account status hidden by unmatched-movement count"
+    },
+    {
+      "id": "B03",
+      "status": "implemented",
+      "finding": "Import and connection mixed into reconciliation methods"
+    },
+    {
+      "id": "B04",
+      "status": "implemented",
+      "finding": "Partial statement reconciliation omitted from pending count"
+    },
+    {
+      "id": "B05",
+      "status": "open",
+      "finding": "Audit and align compact transfer/adjustment/connection dialogs and confirmation/proof with shared desktop shell"
+    },
+    {
+      "id": "B06",
+      "status": "open",
+      "finding": "Review data/account actions, statement history and export/import scope"
+    },
+    {
+      "id": "B07",
+      "status": "open",
+      "finding": "Review reconciliation batch/automatic/manual workspaces, search, filters and guidance"
+    },
+    {
+      "id": "B08",
+      "status": "open",
+      "finding": "Test transfers, adjustments, imports, duplicate handling, partial/batch, unlink, storage failures and company isolation"
+    }
+  ],
+  "rule": "Preserve R186 fixed header, sidebar, tabs and footer; scroll only content. No competing custom component or automatic official promotion."
+}

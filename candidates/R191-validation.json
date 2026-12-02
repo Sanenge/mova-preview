@@ -1,0 +1,78 @@
+[
+  {
+    "case": "account-home",
+    "width": 1280,
+    "ok": true,
+    "accounts": 2
+  },
+  {
+    "case": "general-movements",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "account-scope",
+    "width": 1280,
+    "ok": true,
+    "id": "b1"
+  },
+  {
+    "case": "reconcile-actions",
+    "width": 1280,
+    "ok": true,
+    "pending": 0
+  },
+  {
+    "case": "method-only",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "settings-retained",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "return-home",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "account-home",
+    "width": 390,
+    "ok": true,
+    "accounts": 2
+  },
+  {
+    "case": "general-movements",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "account-scope",
+    "width": 390,
+    "ok": true,
+    "id": "b1"
+  },
+  {
+    "case": "reconcile-actions",
+    "width": 390,
+    "ok": true,
+    "pending": 0
+  },
+  {
+    "case": "method-only",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "settings-retained",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "return-home",
+    "width": 390,
+    "ok": true
+  }
+]
