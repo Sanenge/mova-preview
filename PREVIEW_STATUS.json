@@ -12,9 +12,9 @@
   "browser_validation": "not run",
   "policy": "This is a preserved cumulative preview; do not replace it with a divergent build. Future candidates must be generated from the authoritative source, carry exact source commit and artifact checksum, and be reviewed before promotion. No real data, backend or credentials.",
   "latest_candidate": {
-    "revision": "R158-C08.04",
-    "entrypoint": "candidates/R158-C08.04.html",
-    "manifest": "candidates/R158-C08.04.json",
+    "revision": "R184",
+    "entrypoint": "candidates/R184-finance-selectors.html",
+    "manifest": "candidates/R184-manifest.json",
     "status": "AWAITING_APPROVAL"
   }
 }

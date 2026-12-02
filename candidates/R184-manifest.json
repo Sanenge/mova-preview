@@ -1,0 +1,27 @@
+{
+  "revision": "R184",
+  "parent_revision": "R183",
+  "parent_preview_commit": "e73c9726bf0126ae161bb7d7d692ca762963d92e",
+  "parent_html_blob": "4fbd43a923332b9168c4f835c795c3f26e10f71a",
+  "entrypoint": "candidates/R184-finance-selectors.html",
+  "sha256": "8397bcfa2f7097c64d7f5e8e80878767425f65439ecbcd5c4c132e585eaaeef9",
+  "bytes": 3768029,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "targeted browser checks 1280x900 and 390x844, no page errors",
+  "evidence": "candidates/R184-validation.json",
+  "changes": [
+    "Competence month/year and native field sync",
+    "Current default registration date",
+    "Payment method mandatory on settlements",
+    "Optional origin unlink action",
+    "Guard graph and proof against absent data",
+    "Correct candidate revision metadata and recurring label"
+  ],
+  "next": "R185: fiscal distinctions and obligations, deduction allocation, contractual retention release, discount/reversal; verify full transactional flow and cross-module consistency. Start from this exact HTML, not index.html.",
+  "limitations": [
+    "No live fiscal or banking integration tested",
+    "No full regression of all finance routes",
+    "Source parity to production not established"
+  ]
+}
