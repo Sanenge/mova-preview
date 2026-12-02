@@ -1,0 +1,27 @@
+{
+  "revision": "R190",
+  "parent_revision": "R189",
+  "parent_preview_commit": "2616517a0d597097469952637e44db890e774fd1",
+  "parent_html_sha256": "b1cab506e6d197d543cd3b833e245b126f8c35cb75acec6d24182c9f8b16ee52",
+  "entrypoint": "candidates/R190-finance-review.html",
+  "sha256": "3f5246d6e0e6085c2ed92c286f00bf50cc6b9726f53906673f28da809cb8a8e6",
+  "bytes": 3798824,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "28 checks (14 each desktop/mobile): monetary composition, invalid amounts/dates, rate allocation, CSV parser, recurrence calendar, eight financial routes, detail composition and tab wrapper; no uncaught page errors",
+  "evidence": "candidates/R190-validation.json",
+  "changes": [
+    "Use current local date for recurring occurrence materialization and cancellation cutoff",
+    "Prevent recurring refunds inheriting separate-tax metadata",
+    "Validate installment dates, recurring values and remove zero-cent allocations",
+    "Display declared tax/discount/retention composition in title detail without automatic creation of obligations"
+  ],
+  "limitations": [
+    "No live banking, external fiscal or multiuser integration",
+    "Automatic tax payable/guide creation intentionally not implemented pending domain rules",
+    "Route checks are smoke tests, not full transaction regression",
+    "Persistence fault injection, printing, integrated purchasing and accounting remain pending",
+    "No production source parity established"
+  ],
+  "next": "Start new banking consolidation cycle from R190. Audit information architecture and all banking dialogs; preserve native components and approved R186 geometry. R191 architecture and navigation; R192 account/statement detail and actions; R193 transfers, adjustments and confirmations; R194 reconciliation/import/history; R195 integrated bank validation. Scope based on audit findings, not fixed revision count."
+}

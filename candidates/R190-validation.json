@@ -1,0 +1,224 @@
+[
+  {
+    "case": "tax-composition",
+    "width": 1280,
+    "ok": true,
+    "net": 88000,
+    "gross": 100000,
+    "future": 5000,
+    "ded": 12000
+  },
+  {
+    "case": "invalid-amount-date",
+    "width": 1280,
+    "ok": true,
+    "errors": 2
+  },
+  {
+    "case": "cost-center-allocation",
+    "width": 1280,
+    "ok": true,
+    "matrix": [
+      [
+        {
+          "id": "a",
+          "bp": 3333,
+          "cents": 11110
+        },
+        {
+          "id": "b",
+          "bp": 6667,
+          "cents": 22223
+        }
+      ],
+      [
+        {
+          "id": "a",
+          "bp": 3333,
+          "cents": 22220
+        },
+        {
+          "id": "b",
+          "bp": 6667,
+          "cents": 44447
+        }
+      ]
+    ]
+  },
+  {
+    "case": "statement-parser",
+    "width": 1280,
+    "ok": true,
+    "valid": 1,
+    "invalid": 2
+  },
+  {
+    "case": "recurrence-calendar",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "route-payments",
+    "width": 1280,
+    "ok": true,
+    "heading": "Contas a pagar"
+  },
+  {
+    "case": "route-receipts",
+    "width": 1280,
+    "ok": true,
+    "heading": "Contas a receber"
+  },
+  {
+    "case": "route-entries",
+    "width": 1280,
+    "ok": true,
+    "heading": "Lançamentos"
+  },
+  {
+    "case": "route-cashflow",
+    "width": 1280,
+    "ok": true,
+    "heading": "Fluxo de caixa"
+  },
+  {
+    "case": "route-result",
+    "width": 1280,
+    "ok": true,
+    "heading": "Resultado financeiro"
+  },
+  {
+    "case": "route-accountsplan",
+    "width": 1280,
+    "ok": true,
+    "heading": "Plano de contas"
+  },
+  {
+    "case": "route-financecontrol",
+    "width": 1280,
+    "ok": true,
+    "heading": "Controle financeiro"
+  },
+  {
+    "case": "route-banks",
+    "width": 1280,
+    "ok": true,
+    "heading": "Contas bancárias"
+  },
+  {
+    "case": "tax-detail",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "tax-composition",
+    "width": 390,
+    "ok": true,
+    "net": 88000,
+    "gross": 100000,
+    "future": 5000,
+    "ded": 12000
+  },
+  {
+    "case": "invalid-amount-date",
+    "width": 390,
+    "ok": true,
+    "errors": 2
+  },
+  {
+    "case": "cost-center-allocation",
+    "width": 390,
+    "ok": true,
+    "matrix": [
+      [
+        {
+          "id": "a",
+          "bp": 3333,
+          "cents": 11110
+        },
+        {
+          "id": "b",
+          "bp": 6667,
+          "cents": 22223
+        }
+      ],
+      [
+        {
+          "id": "a",
+          "bp": 3333,
+          "cents": 22220
+        },
+        {
+          "id": "b",
+          "bp": 6667,
+          "cents": 44447
+        }
+      ]
+    ]
+  },
+  {
+    "case": "statement-parser",
+    "width": 390,
+    "ok": true,
+    "valid": 1,
+    "invalid": 2
+  },
+  {
+    "case": "recurrence-calendar",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "route-payments",
+    "width": 390,
+    "ok": true,
+    "heading": "Contas a pagar"
+  },
+  {
+    "case": "route-receipts",
+    "width": 390,
+    "ok": true,
+    "heading": "Contas a receber"
+  },
+  {
+    "case": "route-entries",
+    "width": 390,
+    "ok": true,
+    "heading": "Lançamentos"
+  },
+  {
+    "case": "route-cashflow",
+    "width": 390,
+    "ok": true,
+    "heading": "Fluxo de caixa"
+  },
+  {
+    "case": "route-result",
+    "width": 390,
+    "ok": true,
+    "heading": "Resultado financeiro"
+  },
+  {
+    "case": "route-accountsplan",
+    "width": 390,
+    "ok": true,
+    "heading": "Plano de contas"
+  },
+  {
+    "case": "route-financecontrol",
+    "width": 390,
+    "ok": true,
+    "heading": "Controle financeiro"
+  },
+  {
+    "case": "route-banks",
+    "width": 390,
+    "ok": true,
+    "heading": "Contas bancárias"
+  },
+  {
+    "case": "tax-detail",
+    "width": 390,
+    "ok": true
+  }
+]
