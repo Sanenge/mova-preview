@@ -1,0 +1,28 @@
+{
+  "revision": "R185",
+  "parent_revision": "R184",
+  "parent_preview_commit": "476c2ad50fd4051eecd4c067f7a94e1e4c87bbfd",
+  "parent_html_sha256": "8397bcfa2f7097c64d7f5e8e80878767425f65439ecbcd5c4c132e585eaaeef9",
+  "entrypoint": "candidates/R185-finance-workspace.html",
+  "sha256": "034d9ff8252da4795011e46d3a446923e249b5a3ad35043e50e5ac286a8c138a",
+  "bytes": 3777061,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "12 targeted browser scenarios, fixed rail/header/footer/tabs in 1280x900 and 1280x720; mobile 390x844 smoke checks; no page errors",
+  "evidence": "candidates/R185-validation.json",
+  "changes": [
+    "Independent desktop content scroll for finance record, settlement, creation and applicable split layouts",
+    "Fixed identification and footer; sticky neutral tabs",
+    "Compact settlement summary; inline-context validation feedback",
+    "Segmented document/history/title rows and banking detail",
+    "Transparent radial table action increased from 24px to 38px",
+    "Revision metadata"
+  ],
+  "limitations": [
+    "No full application regression; split review/proof/conference layouts not individually exercised",
+    "Very short desktop viewports at or below 600px allow left rail scroll for accessibility",
+    "Existing business logic preserved; tax obligations and transactional flows still require separate audit",
+    "Source parity to production not established"
+  ],
+  "next": "R186: extend verification to receivables, reviews, receipts, proofs, reconciliation, remaining compact windows; audit segmented row variants and validate dark/light at real device sizes. Start from R185 HTML, not index.html. Fiscal/retention work remains pending."
+}

@@ -1,0 +1,608 @@
+[
+  {
+    "name": "record",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "size": [
+      160,
+      70,
+      960,
+      760
+    ],
+    "before": [
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "t0": [
+      486,
+      209,
+      608,
+      48
+    ],
+    "t1": [
+      486,
+      209,
+      608,
+      48
+    ],
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 139,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "payment",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "size": [
+      160,
+      70,
+      960,
+      760
+    ],
+    "before": [
+      [
+        184,
+        209,
+        280,
+        402
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        209,
+        280,
+        402
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 43,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "entry",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "size": [
+      160,
+      70,
+      960,
+      760
+    ],
+    "before": [
+      [
+        184,
+        144,
+        190,
+        341
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        144,
+        190,
+        341
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 0,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "indicator",
+    "width": 38,
+    "height": 900,
+    "theme": "dark",
+    "bg": "rgba(0, 0, 0, 0)",
+    "label": "Evolucao · 0% liquidado",
+    "errors": []
+  },
+  {
+    "name": "record",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "size": [
+      160,
+      24,
+      960,
+      672
+    ],
+    "before": [
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "t0": [
+      486,
+      151,
+      608,
+      48
+    ],
+    "t1": [
+      486,
+      151,
+      608,
+      48
+    ],
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 215,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "payment",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "size": [
+      160,
+      24,
+      960,
+      672
+    ],
+    "before": [
+      [
+        184,
+        151,
+        280,
+        327
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        151,
+        280,
+        327
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 113,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "entry",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "size": [
+      160,
+      24,
+      960,
+      672
+    ],
+    "before": [
+      [
+        184,
+        98,
+        190,
+        293
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "after": [
+      [
+        184,
+        98,
+        190,
+        293
+      ],
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "auto",
+    "bodyOverflow": "hidden",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 0,
+    "moved": 500,
+    "split": true
+  },
+  {
+    "name": "indicator",
+    "width": 38,
+    "height": 720,
+    "theme": "light",
+    "bg": "rgba(0, 0, 0, 0)",
+    "label": "Evolucao · 0% liquidado",
+    "errors": []
+  },
+  {
+    "name": "record",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "size": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "before": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "after": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "t0": [
+      16,
+      372,
+      358,
+      55
+    ],
+    "t1": [
+      16,
+      372,
+      358,
+      55
+    ],
+    "overflow": "visible",
+    "bodyOverflow": "auto",
+    "railFits": true,
+    "bodyScroll": 335,
+    "original": 0,
+    "moved": 0,
+    "split": true
+  },
+  {
+    "name": "payment",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "size": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "before": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "after": [
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "visible",
+    "bodyOverflow": "auto",
+    "railFits": true,
+    "bodyScroll": 0,
+    "original": 0,
+    "moved": 0,
+    "split": true
+  },
+  {
+    "name": "entry",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "size": [
+      0,
+      0,
+      390,
+      844
+    ],
+    "before": [
+      [
+        16,
+        72,
+        358,
+        49
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "after": [
+      [
+        16,
+        72,
+        358,
+        49
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ]
+    ],
+    "t0": null,
+    "t1": null,
+    "overflow": "visible",
+    "bodyOverflow": "auto",
+    "railFits": true,
+    "bodyScroll": 28,
+    "original": 0,
+    "moved": 0,
+    "split": true
+  },
+  {
+    "name": "indicator",
+    "width": 38,
+    "height": 844,
+    "theme": "dark",
+    "bg": "rgba(0, 0, 0, 0)",
+    "label": "Evolucao · 0% liquidado",
+    "errors": []
+  }
+]
