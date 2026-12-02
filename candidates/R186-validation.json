@@ -1,0 +1,422 @@
+[
+  {
+    "type": "Despesa",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "hidden",
+    "contentOverflow": "auto",
+    "bodyOverflow": "hidden",
+    "before": [
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ],
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        484,
+        209,
+        612,
+        49
+      ]
+    ],
+    "after": [
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ],
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        484,
+        209,
+        612,
+        49
+      ]
+    ],
+    "moved": 500,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  },
+  {
+    "type": "Receita",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "hidden",
+    "contentOverflow": "auto",
+    "bodyOverflow": "hidden",
+    "before": [
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ],
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        484,
+        209,
+        612,
+        49
+      ]
+    ],
+    "after": [
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        760,
+        960,
+        70
+      ],
+      [
+        184,
+        209,
+        280,
+        347
+      ],
+      [
+        484,
+        209,
+        612,
+        49
+      ]
+    ],
+    "moved": 500,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  },
+  {
+    "type": "Despesa",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "hidden",
+    "contentOverflow": "auto",
+    "bodyOverflow": "hidden",
+    "before": [
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ],
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        484,
+        151,
+        612,
+        49
+      ]
+    ],
+    "after": [
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ],
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        484,
+        151,
+        612,
+        49
+      ]
+    ],
+    "moved": 500,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  },
+  {
+    "type": "Receita",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "hidden",
+    "contentOverflow": "auto",
+    "bodyOverflow": "hidden",
+    "before": [
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ],
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        484,
+        151,
+        612,
+        49
+      ]
+    ],
+    "after": [
+      [
+        160,
+        24,
+        960,
+        74
+      ],
+      [
+        160,
+        626,
+        960,
+        70
+      ],
+      [
+        184,
+        151,
+        280,
+        325
+      ],
+      [
+        484,
+        151,
+        612,
+        49
+      ]
+    ],
+    "moved": 500,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  },
+  {
+    "type": "Despesa",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "visible",
+    "contentOverflow": "visible",
+    "bodyOverflow": "auto",
+    "before": [
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        372,
+        358,
+        55
+      ]
+    ],
+    "after": [
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        372,
+        358,
+        55
+      ]
+    ],
+    "moved": 0,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  },
+  {
+    "type": "Receita",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "siblings": true,
+    "tabInsideScroll": false,
+    "mainOverflow": "visible",
+    "contentOverflow": "visible",
+    "bodyOverflow": "auto",
+    "before": [
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        393,
+        358,
+        55
+      ]
+    ],
+    "after": [
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        0,
+        0,
+        0,
+        0
+      ],
+      [
+        16,
+        393,
+        358,
+        55
+      ]
+    ],
+    "moved": 0,
+    "tabs": [
+      "data",
+      "docs",
+      "history"
+    ],
+    "errors": []
+  }
+]

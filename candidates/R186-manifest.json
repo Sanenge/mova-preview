@@ -1,0 +1,25 @@
+{
+  "revision": "R186",
+  "parent_revision": "R185",
+  "parent_preview_commit": "160c09fe13abff842a306681efcb0bf1e61f2e1c",
+  "parent_html_sha256": "034d9ff8252da4795011e46d3a446923e249b5a3ad35043e50e5ac286a8c138a",
+  "entrypoint": "candidates/R186-fixed-tabs.html",
+  "sha256": "33e889325ecde2a2403b5f31b6b6a78c254235136a4865ba3968f4dc54d9e63f",
+  "bytes": 3778750,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "6 targeted browser scenarios (2 finance record types x 3 viewports); 500px independent desktop scroll; unchanged tabs, header, footer and left rail geometry; tab selection and refresh; no page errors",
+  "evidence": "candidates/R186-validation.json",
+  "changes": [
+    "Desktop record tabs are separate sibling of scrollable panel",
+    "Tab changes reset only tab-content scroll",
+    "Preserve existing native components and mobile layout; mobile tabs use sticky positioning"
+  ],
+  "limitations": [
+    "Mobile smoke test only; fixed geometry asserted on desktop",
+    "Installment-specific tab not exercised separately",
+    "Remaining finance windows and fiscal rules still need audit",
+    "Source parity to production not established"
+  ],
+  "next": "Continue from R186 HTML. Review proof, payment/receipt, bank reconciliation, compact dialogs, segmented rows, financial rules and integrations. Preserve fixed tabs and independent scroll in every applicable desktop workspace."
+}
