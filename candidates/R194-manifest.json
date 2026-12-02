@@ -1,0 +1,26 @@
+{
+  "revision": "R194",
+  "parent_revision": "R193",
+  "parent_preview_commit": "aac65dc5e54292b3f8f1ca728ffacf6ed33e3b4f",
+  "parent_html_sha256": "66f45ad9f0d788d65acbe03c28add8fe12bbc62f3fee2602f25df462eac4a56a",
+  "entrypoint": "candidates/R194-bank-carousel-circular.html",
+  "sha256": "195d545c3c1b4fb568ab5a4f5b854b619d60fb8f4d0f2dd3a485794e3095e580",
+  "bytes": 3817681,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "42 checks at 1280x900, 390x844, 320x720; previous and next visible with distinct cyclic neighbors, first/last wrap, no arrows/toolbar, smaller blurred neighbors, single and two-card cases, five-card sequence, active color edit and filtered table; zero uncaught page errors",
+  "evidence": "candidates/R194-validation.json",
+  "changes": [
+    "Replace scroll/arrow navigation with cyclic visible card selection",
+    "Previous card always visible when another account exists; next card visible when at least three distinct cards exist",
+    "Keep a small left preview, active card enlarged, following card on right; no external arrow or position controls",
+    "Animate slot positions and dimensions; respect reduced motion",
+    "Retain native button keyboard activation, color editor, account scope and operations"
+  ],
+  "limitations": [
+    "When there is only one registered bank account, there is one unique neighbor, shown at left; no duplicate card. Without registered accounts, only total is shown.",
+    "Tests use local demonstration records, not live banking or real touch devices. Visual screenshot review not independently performed.",
+    "Other bank dialogs remain in audit queue."
+  ],
+  "next": "Continue from R194-bank-carousel-circular.html. Preserve cyclic click-only carousel and inline color editor. Resume detailed review of banking dialogs, statements, reconciliation and native fixed workspace per R191-bank-audit.json. Do not promote to official without approval."
+}
