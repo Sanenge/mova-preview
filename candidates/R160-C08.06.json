@@ -1,0 +1,42 @@
+{
+  "revision": "R160-C08.06",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "d6dff46aba394ac2492b0ff956da380843f0e3af",
+  "baseline_path": "candidates/R159-C08.05.html",
+  "baseline_sha256": "a5cbe4efd8322ddcbfc6b499b75306ecbab29391eeee8f10bdf9b38c7bc6af8d",
+  "source_commit": "1a40512d74806d4ba62c305076eb731ee7c1be59",
+  "source_path": "docs/reconciliation/r160-admin-import",
+  "html_sha256": "c2950db2d0d67afa2444c34518a1e686c7be6aab066913bb2724709db604426c",
+  "html_bytes": 3545142,
+  "validation": {
+    "widths": [
+      1280,
+      390
+    ],
+    "stages_measured": [
+      "Arquivo",
+      "Colunas",
+      "Revisão",
+      "Conclusão"
+    ],
+    "desktop_dialog": [
+      960,
+      680
+    ],
+    "mobile_dialog": [
+      390,
+      850
+    ],
+    "admin_routes": true,
+    "finance_shortcuts": true,
+    "imported_per_width": 1,
+    "blocked_per_width": 1,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "cumulative visual candidate only; modular source parity pending",
+    "offline demonstration; not production",
+    "transient validation/commit stages use same layout, not individually measured"
+  ]
+}
