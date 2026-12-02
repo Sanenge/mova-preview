@@ -1,0 +1,92 @@
+[
+  {
+    "case": "initial",
+    "width": 1280,
+    "ok": true,
+    "card": "Saldo geral\nTodas as contas\nR$ 61.000,00\n2 contas · saldo registrado no MOVA",
+    "accounts": 3
+  },
+  {
+    "case": "account-filter",
+    "width": 1280,
+    "ok": true,
+    "offset": 0,
+    "count": 2
+  },
+  {
+    "case": "color-save",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "export-scope",
+    "width": 1280,
+    "ok": true,
+    "account": "b1"
+  },
+  {
+    "case": "keyboard",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "scroll-filter",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "persisted-color",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "general-color",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "initial",
+    "width": 390,
+    "ok": true,
+    "card": "Saldo geral\nTodas as contas\nR$ 61.000,00\n2 contas · saldo registrado no MOVA",
+    "accounts": 3
+  },
+  {
+    "case": "account-filter",
+    "width": 390,
+    "ok": true,
+    "offset": 0.2265625,
+    "count": 2
+  },
+  {
+    "case": "color-save",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "export-scope",
+    "width": 390,
+    "ok": true,
+    "account": "b1"
+  },
+  {
+    "case": "keyboard",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "scroll-filter",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "persisted-color",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "general-color",
+    "width": 390,
+    "ok": true
+  }
+]

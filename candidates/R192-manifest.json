@@ -1,0 +1,29 @@
+{
+  "revision": "R192",
+  "parent_revision": "R191",
+  "parent_preview_commit": "4c05ea83a19c3d4f19dc142c37f8b0784156a4bd",
+  "parent_html_sha256": "e773f3583f463957f9ea7d43eb12f8ee0a563514b265e967b06a52d0203e0ea4",
+  "entrypoint": "candidates/R192-bank-carousel.html",
+  "sha256": "2cd386d353731685da6d47725bd78e8d68b5b45d42f4db6a49b5a8f8d7d5013f",
+  "bytes": 3814361,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "16 checks, 8 per desktop/mobile, including initial selection, account scope, visual emphasis and centering, color persistence, export account context, keyboard and scroll-driven selection, consolidated card color; no uncaught page errors",
+  "evidence": "candidates/R192-validation.json",
+  "changes": [
+    "Replace R191 two-view banking landing with account carousel and persistent movements table",
+    "Consolidated balance is first card; includes all registered accounts, including inactive, matching all-account movement scope",
+    "Selection filters native bank table; retain query/date filters and reset pagination on account change",
+    "Active card centered, enlarged relative to inactive cards; subtle blur and opacity on inactive cards",
+    "Five theme-aware palette choices saved on bank account or company bank book for consolidated card",
+    "Explicit account details and reconciliation actions; export reflects selected account and duplicate table export removed",
+    "Keyboard navigation and native horizontal scroll; desktop arrow controls"
+  ],
+  "limitations": [
+    "Simulated preview with local persistence; no cross-user preferences or production database integration",
+    "Mobile touch gestures use native scrolling; automated scroll selection tested, not physical device swipe",
+    "No full visual regression across extreme viewports or large account counts; resize while page remains open not separately tested",
+    "R192 was reprioritized to user-requested carousel; comprehensive bank dialog audit remains next"
+  ],
+  "next": "Continue from R192-bank-carousel.html. R193: detailed banking dialogs and forms (registration, edit, transfer, adjustments, connection, confirmation, movement details); R194: ledger/statement navigation, filters, export/import scope and reconciliation; R195+: integrated bank validation. Keep R186 fixed structural shell, existing approved design tokens and native state owners; do not promote to official without approval."
+}
