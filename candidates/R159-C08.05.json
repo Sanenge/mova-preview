@@ -1,0 +1,32 @@
+{
+  "revision": "R159-C08.05",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "39945b060848147dd9fdf8fb70cdb1a381f42616",
+  "baseline_path": "candidates/R158-C08.04.html",
+  "baseline_sha256": "7d4289ffb94ef509be2b8b4444701e8a0f37c6222988e38df998123c45b918d3",
+  "source_commit": "9765097b93e170a4828f9cabbb6c438b49e3aef2",
+  "source_path": "docs/reconciliation/r159-finance-control",
+  "html_sha256": "a5cbe4efd8322ddcbfc6b499b75306ecbab29391eeee8f10bdf9b38c7bc6af8d",
+  "html_bytes": 3541026,
+  "validation": {
+    "widths": [
+      1280,
+      390
+    ],
+    "formats": [
+      "CSV",
+      "XLSX"
+    ],
+    "accepted_per_width": 2,
+    "blocked_per_width": 4,
+    "warning_per_width": 1,
+    "reconciliation_states": 4,
+    "js_errors": 0
+  },
+  "limitations": [
+    "temporary cumulative HTML integration, modular source parity pending",
+    "offline synthetic records; no backend or durable jobs",
+    "stock/patrimony import and fiscal validation deferred"
+  ],
+  "approval": null
+}
