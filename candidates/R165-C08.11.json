@@ -1,0 +1,41 @@
+{
+  "revision": "R165-C08.11",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "d98d309dfd15abbd77abc3dfeef70848e7a38bbb",
+  "baseline_path": "candidates/R164-C08.10.html",
+  "baseline_sha256": "5c9020d6cdceb9a5d62d9018871e8000b6e73d845085702e3d60d572480fb1ca",
+  "source_commit": "85eafd6fa7cdecc6ad46af7542b81d2d8c90dc3b",
+  "source_path": "docs/reconciliation/r165-native-adaptive",
+  "html_sha256": "6df34cf0ef96f402520e5605a0eef77c27c6666af0c1599d020afddab8fde9db",
+  "html_bytes": 3579079,
+  "validation": {
+    "scenarios": [
+      {
+        "width": 1280,
+        "theme": "light"
+      },
+      {
+        "width": 390,
+        "theme": "light"
+      },
+      {
+        "width": 390,
+        "theme": "dark"
+      }
+    ],
+    "native_mobile_navigation": true,
+    "native_mobile_record_cards": true,
+    "native_desktop_table_fit_and_d14": true,
+    "details_in_preview": true,
+    "correction_and_commit": 2,
+    "history_and_control": true,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "visual cumulative candidate; modular parity pending",
+    "synthetic CSV test; not new XLSX or large volume test",
+    "desktop dark not tested",
+    "not production"
+  ]
+}
