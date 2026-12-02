@@ -1,0 +1,28 @@
+{
+  "revision": "R162-C08.08",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "f9668324353f3bf6f9f13735eccea065e395b3c7",
+  "baseline_path": "candidates/R161-C08.07.html",
+  "baseline_sha256": "6e2056c059af6152555d73d305f884a472371eb78cb6ca53c924658cf340b15c",
+  "source_commit": "f26cfdf082ab7cfad9718d9db98bfb622afd3213",
+  "source_path": "docs/reconciliation/r162-import-table",
+  "html_sha256": "c48d0690ce5af966dc67d898b5b569b62135f95e11887e2f2bf1ad959b21c263",
+  "html_bytes": 3554530,
+  "validation": {
+    "widths": [
+      1280,
+      390
+    ],
+    "sample_valid": 6,
+    "duplicate_reimport_blocked": 6,
+    "diagnostic_full_text": true,
+    "native_mt_table": true,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "visual cumulative candidate; modular parity pending",
+    "CSV tested; no new XLSX end-to-end test",
+    "not production"
+  ]
+}
