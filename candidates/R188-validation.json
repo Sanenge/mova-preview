@@ -1,0 +1,503 @@
+[
+  {
+    "case": "extract",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        191,
+        159,
+        276,
+        185
+      ],
+      [
+        167,
+        86,
+        946,
+        73
+      ],
+      [
+        167,
+        765,
+        946,
+        69
+      ],
+      [
+        486,
+        159,
+        603,
+        32
+      ]
+    ],
+    "after": [
+      [
+        191,
+        159,
+        276,
+        185
+      ],
+      [
+        167,
+        86,
+        946,
+        73
+      ],
+      [
+        167,
+        765,
+        946,
+        69
+      ],
+      [
+        486,
+        159,
+        603,
+        32
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "editor",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        185,
+        145,
+        190,
+        262
+      ],
+      [
+        161,
+        71,
+        959,
+        74
+      ],
+      [
+        161,
+        760,
+        959,
+        70
+      ]
+    ],
+    "after": [
+      [
+        185,
+        145,
+        190,
+        262
+      ],
+      [
+        161,
+        71,
+        959,
+        74
+      ],
+      [
+        161,
+        760,
+        959,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "manual",
+    "width": 1280,
+    "height": 900,
+    "theme": "dark",
+    "before": [
+      [
+        184,
+        144,
+        280,
+        445
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        753,
+        960,
+        78
+      ],
+      [
+        484,
+        144,
+        612,
+        108
+      ]
+    ],
+    "after": [
+      [
+        184,
+        144,
+        280,
+        445
+      ],
+      [
+        160,
+        70,
+        960,
+        74
+      ],
+      [
+        160,
+        753,
+        960,
+        78
+      ],
+      [
+        484,
+        144,
+        612,
+        108
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "reconcile-commit",
+    "width": 1280,
+    "applied": 12500,
+    "remaining": 0,
+    "balance": 6875
+  },
+  {
+    "case": "extract",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        185,
+        101,
+        279,
+        187
+      ],
+      [
+        161,
+        27,
+        957,
+        74
+      ],
+      [
+        161,
+        627,
+        957,
+        70
+      ],
+      [
+        484,
+        101,
+        610,
+        32
+      ]
+    ],
+    "after": [
+      [
+        185,
+        101,
+        279,
+        187
+      ],
+      [
+        161,
+        27,
+        957,
+        74
+      ],
+      [
+        161,
+        627,
+        957,
+        70
+      ],
+      [
+        484,
+        101,
+        610,
+        32
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "editor",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        185,
+        99,
+        190,
+        262
+      ],
+      [
+        161,
+        25,
+        959,
+        74
+      ],
+      [
+        161,
+        627,
+        959,
+        70
+      ]
+    ],
+    "after": [
+      [
+        185,
+        99,
+        190,
+        262
+      ],
+      [
+        161,
+        25,
+        959,
+        74
+      ],
+      [
+        161,
+        627,
+        959,
+        70
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "manual",
+    "width": 1280,
+    "height": 720,
+    "theme": "light",
+    "before": [
+      [
+        191,
+        112,
+        276,
+        438
+      ],
+      [
+        167,
+        39,
+        946,
+        73
+      ],
+      [
+        167,
+        625,
+        946,
+        76
+      ],
+      [
+        486,
+        112,
+        603,
+        106
+      ]
+    ],
+    "after": [
+      [
+        191,
+        112,
+        276,
+        438
+      ],
+      [
+        167,
+        39,
+        946,
+        73
+      ],
+      [
+        167,
+        625,
+        946,
+        76
+      ],
+      [
+        486,
+        112,
+        603,
+        106
+      ]
+    ],
+    "moved": 500,
+    "railFits": true,
+    "bodyOverflow": "hidden",
+    "contentOverflow": "auto",
+    "horizontal": 0
+  },
+  {
+    "case": "reconcile-commit",
+    "width": 1280,
+    "applied": 12500,
+    "remaining": 0,
+    "balance": 6875
+  },
+  {
+    "case": "extract",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "before": [
+      [
+        16,
+        73,
+        358,
+        171
+      ],
+      [
+        0,
+        1,
+        390,
+        72
+      ],
+      [
+        0,
+        775,
+        390,
+        70
+      ],
+      [
+        16,
+        261,
+        358,
+        89
+      ]
+    ],
+    "after": [
+      [
+        16,
+        73,
+        358,
+        171
+      ],
+      [
+        0,
+        1,
+        390,
+        72
+      ],
+      [
+        0,
+        775,
+        390,
+        70
+      ],
+      [
+        16,
+        261,
+        358,
+        89
+      ]
+    ],
+    "moved": 0,
+    "railFits": true,
+    "bodyOverflow": "auto",
+    "contentOverflow": "visible",
+    "horizontal": 0
+  },
+  {
+    "case": "manual",
+    "width": 390,
+    "height": 844,
+    "theme": "dark",
+    "before": [
+      [
+        16,
+        72,
+        358,
+        355
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        16,
+        444,
+        358,
+        138
+      ]
+    ],
+    "after": [
+      [
+        16,
+        72,
+        358,
+        355
+      ],
+      [
+        0,
+        0,
+        390,
+        72
+      ],
+      [
+        0,
+        774,
+        390,
+        70
+      ],
+      [
+        16,
+        444,
+        358,
+        138
+      ]
+    ],
+    "moved": 0,
+    "railFits": true,
+    "bodyOverflow": "auto",
+    "contentOverflow": "visible",
+    "horizontal": 0
+  },
+  {
+    "case": "reconcile-commit",
+    "width": 390,
+    "applied": 12500,
+    "remaining": 0,
+    "balance": 6875
+  }
+]

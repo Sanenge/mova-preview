@@ -1,0 +1,28 @@
+{
+  "revision": "R188",
+  "parent_revision": "R187",
+  "parent_preview_commit": "865008a0dd2b97f12ea406b37196e3988769ac1b",
+  "parent_html_sha256": "f321b9f2819e1baaee33927bc667736f2243ddea6fcd02dfc4afafe554da8d10",
+  "entrypoint": "candidates/R188-bank-workspace.html",
+  "sha256": "1f61267837f2aa5977f56fa87e45f3e0f0ea6e256939baa8e000fad6b7d88afd",
+  "bytes": 3792405,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "11 targeted scenarios at 1280x900 dark, 1280x720 light, 390x844 dark. Extract and reconciliation geometry, account editor desktop geometry, full simulated reconciliation in three viewports; balance invariant and no page errors",
+  "evidence": "candidates/R188-validation.json",
+  "changes": [
+    "Bank extract with fixed balance summary and independent list scroll",
+    "Manual reconciliation with fixed statement summary and search tools, independent matching list",
+    "Bank editor independent content scroll",
+    "History tabs/search/pager outside history list scroll",
+    "Native segmented bank and reconciliation rows"
+  ],
+  "limitations": [
+    "Simulated reconciliation using isolated fixture, no live banking",
+    "History captured but fixed geometry not independently asserted",
+    "Transfer, adjustments, import, batch and partial reconciliation not individually exercised",
+    "R187 print verification and full regression remain pending",
+    "Source parity to production not established"
+  ],
+  "next": "Start from R188 HTML. Audit partial and batch reconciliation, bank transfers and adjustments, imported statement validation, overdue date and financial rules, taxes and integration. Retain fixed tabs and existing Design System."
+}
