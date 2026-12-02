@@ -1,0 +1,30 @@
+{
+  "revision": "R163-C08.09",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "2710751a9cdd69c884890a3c4e10eef278f3435f",
+  "baseline_path": "candidates/R162-C08.08.html",
+  "baseline_sha256": "c48d0690ce5af966dc67d898b5b569b62135f95e11887e2f2bf1ad959b21c263",
+  "source_commit": "b2db02bccf17c8324b79e5050d63b924c855eb9c",
+  "source_path": "docs/reconciliation/r163-import-resolution",
+  "html_sha256": "3c240306959c2f6ce0036de44bbc3259c64be77fe8a05c360c19e180d0b72f61",
+  "html_bytes": 3561323,
+  "validation": {
+    "widths": [
+      1280,
+      390
+    ],
+    "reason_required": true,
+    "original_preserved": true,
+    "corrected_and_imported": 1,
+    "lot_history": true,
+    "report_download": true,
+    "verification": true,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "visual cumulative candidate; modular parity pending",
+    "CSV synthetic test; local audit without authenticated actor",
+    "not production"
+  ]
+}
