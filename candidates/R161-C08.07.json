@@ -1,0 +1,37 @@
+{
+  "revision": "R161-C08.07",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "1d1e625557fbff9f9168d9157c46e439845c1512",
+  "baseline_path": "candidates/R160-C08.06.html",
+  "baseline_sha256": "c2950db2d0d67afa2444c34518a1e686c7be6aab066913bb2724709db604426c",
+  "source_commit": "61a27924b959addb60f5ba7edc9b496c66f6d06b",
+  "source_path": "docs/reconciliation/r161-import-refinement",
+  "html_sha256": "6e2056c059af6152555d73d305f884a472371eb78cb6ca53c924658cf340b15c",
+  "html_bytes": 3553545,
+  "validation": {
+    "scenarios": [
+      {
+        "width": 1280,
+        "theme": "light"
+      },
+      {
+        "width": 390,
+        "theme": "light"
+      },
+      {
+        "width": 1280,
+        "theme": "dark"
+      }
+    ],
+    "all_blocked": true,
+    "mapping_retained": true,
+    "corrected_and_imported": 1,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "cumulative visual candidate; modular parity pending",
+    "CSV synthetic data, no new XLSX or large-batch tests",
+    "not production"
+  ]
+}
