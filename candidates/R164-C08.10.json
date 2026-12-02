@@ -1,0 +1,31 @@
+{
+  "revision": "R164-C08.10",
+  "status": "AWAITING_APPROVAL",
+  "baseline_commit": "9319a2b7d23931137a1563fbf9e51ec7c62e0f9c",
+  "baseline_path": "candidates/R163-C08.09.html",
+  "baseline_sha256": "3c240306959c2f6ce0036de44bbc3259c64be77fe8a05c360c19e180d0b72f61",
+  "source_commit": "1a2029a2f5ffb7d69f3487406759321bb0bb24cf",
+  "source_path": "docs/reconciliation/r164-import-design",
+  "html_sha256": "5c9020d6cdceb9a5d62d9018871e8000b6e73d845085702e3d60d572480fb1ca",
+  "html_bytes": 3573068,
+  "validation": {
+    "widths": [
+      1280,
+      390
+    ],
+    "journeys": 4,
+    "sample_imported": 6,
+    "reimport_blocked": 6,
+    "master_correction": true,
+    "history_report": true,
+    "diagnostic_proportions": true,
+    "mapping_sample": true,
+    "js_errors": 0
+  },
+  "approval": null,
+  "limitations": [
+    "visual cumulative candidate; modular parity pending",
+    "CSV synthetic data, light theme only inspected",
+    "no production or backend changes"
+  ]
+}
