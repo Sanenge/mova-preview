@@ -1,0 +1,31 @@
+{
+  "revision": "R189",
+  "parent_revision": "R188",
+  "parent_preview_commit": "9b7b8f4e1bbb3ce51f5d1d8c05b3f494bf5b58a5",
+  "parent_html_sha256": "1f61267837f2aa5977f56fa87e45f3e0f0ea6e256939baa8e000fad6b7d88afd",
+  "entrypoint": "candidates/R189-finance-integrity.html",
+  "sha256": "b1cab506e6d197d543cd3b833e245b126f8c35cb75acec6d24182c9f8b16ee52",
+  "bytes": 3796114,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "14 targeted tests at 1280x900 and 390x844; dynamic aging dates, invalid/stale bank conditions, balanced transfer, partial reconciliation, rejection of invalid batch, successful complete batch; no page errors",
+  "evidence": "candidates/R189-validation.json",
+  "changes": [
+    "Replace 23 fixed aging-date comparisons with dynamic local date boundaries",
+    "Validate active accounts, distinct origin/destination, dates and current/historical transfer balance at review and commit",
+    "Prevent stale transfer confirmation",
+    "Roll back in-memory bank changes on failed persistence",
+    "Reject invalid reconciliation batches before any write; persist valid batches once",
+    "Restore single reconciliation on persistence failure; report audit log failure separately",
+    "Default current date on transfer and adjustment forms"
+  ],
+  "limitations": [
+    "Simulated local browser only; no live banks or real financial records",
+    "Batch commit tested with controlled fixtures, not every batch UI interaction",
+    "Persistence failure branches implemented but not fault-injected",
+    "Adjustment guard tested; full adjustment UI/commit not exercised",
+    "Tax obligations, imported statement validation, cross-module integration, printing and full regressions remain pending",
+    "No production source parity established"
+  ],
+  "next": "Start from R189 HTML, not index.html. R190: integrated regression across approved financial layouts, transfer and reconciliation UI variants, imports and financial/tax obligations; do not claim complete financial homologation until those remaining scopes are tested. Keep candidate and official separate."
+}

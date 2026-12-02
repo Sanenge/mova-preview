@@ -1,0 +1,98 @@
+[
+  {
+    "case": "dynamic-dates",
+    "width": 1280,
+    "ok": true,
+    "today": "20261202",
+    "next": "20261209"
+  },
+  {
+    "case": "bank-validation",
+    "width": 1280,
+    "ok": true,
+    "cases": [
+      "Selecione contas diferentes.",
+      "Informe uma data válida, sem data futura.",
+      "Saldo insuficiente na data da transferência ou no saldo atual.",
+      "Informe a descrição e a natureza do ajuste.",
+      "Selecione contas bancárias ativas."
+    ]
+  },
+  {
+    "case": "stale-transfer-rejected",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "transfer-balanced",
+    "width": 1280,
+    "ok": true,
+    "delta1": -10,
+    "delta2": 10
+  },
+  {
+    "case": "partial-reconciliation",
+    "width": 1280,
+    "ok": true,
+    "applied": 10000
+  },
+  {
+    "case": "batch-all-or-nothing",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "batch-complete",
+    "width": 1280,
+    "ok": true,
+    "linked": 2
+  },
+  {
+    "case": "dynamic-dates",
+    "width": 390,
+    "ok": true,
+    "today": "20261202",
+    "next": "20261209"
+  },
+  {
+    "case": "bank-validation",
+    "width": 390,
+    "ok": true,
+    "cases": [
+      "Selecione contas diferentes.",
+      "Informe uma data válida, sem data futura.",
+      "Saldo insuficiente na data da transferência ou no saldo atual.",
+      "Informe a descrição e a natureza do ajuste.",
+      "Selecione contas bancárias ativas."
+    ]
+  },
+  {
+    "case": "stale-transfer-rejected",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "transfer-balanced",
+    "width": 390,
+    "ok": true,
+    "delta1": -10,
+    "delta2": 10
+  },
+  {
+    "case": "partial-reconciliation",
+    "width": 390,
+    "ok": true,
+    "applied": 10000
+  },
+  {
+    "case": "batch-all-or-nothing",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "batch-complete",
+    "width": 390,
+    "ok": true,
+    "linked": 2
+  }
+]
