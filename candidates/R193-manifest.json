@@ -1,0 +1,27 @@
+{
+  "revision": "R193",
+  "parent_revision": "R192",
+  "parent_preview_commit": "964ae8b513f8fd5459c8e6c4d34cc4c3f2361c85",
+  "parent_html_sha256": "2cd386d353731685da6d47725bd78e8d68b5b45d42f4db6a49b5a8f8d7d5013f",
+  "entrypoint": "candidates/R193-bank-carousel-left.html",
+  "sha256": "66f45ad9f0d788d65acbe03c28add8fe12bbc62f3fee2602f25df462eac4a56a",
+  "bytes": 3816258,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "22 checks at 1280x900 dark and 390x844 light: each card anchored to left edge, active scale/blur, native movement filtering, removal of external controls, internal color editor, saved color persistence, account operations and export context, keyboard and scroll selection; no uncaught page errors",
+  "evidence": "candidates/R193-validation.json",
+  "changes": [
+    "Active account card moves to left edge instead of center, including final card",
+    "Preserve natural carousel order and reduced/blurred inactive cards",
+    "Remove external position indicator, summary text, color button and export icon strip",
+    "Place independent color-edit button inside active card corner; fix consolidated card editor label and encoding",
+    "Retain account detail, reconciliation, adjustment and export in contextual operations menu",
+    "Resize observer maintains current card alignment on viewport resize"
+  ],
+  "limitations": [
+    "Native scroll selection tested in browser; physical swipe and arbitrary resize sequences not independently tested",
+    "Only demonstration accounts and local storage tested; no live banking or multiuser synchronization",
+    "Detailed audit of other banking dialogs remains pending"
+  ],
+  "next": "Start from R193-bank-carousel-left.html. Continue bank dialogs, forms, statements and reconciliation audit per R191-bank-audit.json. Preserve left-leading carousel, fixed desktop workspace and existing design system. Do not promote official without approval."
+}
