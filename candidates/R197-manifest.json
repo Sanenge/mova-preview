@@ -1,0 +1,32 @@
+{
+  "revision": "R197",
+  "parent_revision": "R196",
+  "parent_preview_commit": "d3e57237da2fcc735de6384133e620a1e040fb52",
+  "parent_html_sha256": "fa6ccf59bb5e5d63ca929c06477654820ba781fe87672a9f03d725d0436d7aa4",
+  "entrypoint": "candidates/R197-bank-account-workspace.html",
+  "demo_entrypoint": "candidates/R197-bank-account-workspace.html?demo=bancos",
+  "sha256": "52b9c551839a6bb395cce095e3a651e0c7064f29b7aca46e45a0e0c137c0e04d",
+  "bytes": 5158636,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "30 browser checks on 1440x900 dark, 1280x800 light and 390x844 light: 5+ desktop cards and card controls, native account editor, two-column account overlay, separate reconciliation overlay, locked account on import, OFX file upload and preview, ledger pending view, manual allocation and confirmation, no double-counting or uncaught JS errors.",
+  "evidence": "candidates/R197-validation.json",
+  "changes": [
+    "Slightly enlarge active bank card and increase height, preserve responsive rail density and direction",
+    "Independent edit and view buttons in active account card, no actions menu beside movement table",
+    "Replace account page entry points with account overlay: existing R183 fixed workspace, identity left, account data, reconciliation progress and account operations right",
+    "Expand source card into overlay with reduced-motion support",
+    "Separate reconciliation workspace with import, review methods, search, pending/matched/ignored filters",
+    "Import statement via native file preview and duplicate checks; return to account-filtered main pending ledger",
+    "Distinguish unmatched imported statement records from internal transactions, count both work items, never include statement import in bank balance",
+    "Reuse manual matching engine and scope guards; validated imported debit -> matching existing payment -> no duplicate saldo"
+  ],
+  "limitations": [
+    "Account actions shown on selected account only; clicking another card first selects that account. Card width changes are constrained to retain 5+ desktop cards.",
+    "Pending statement records displayed in separate section within same pending tab, not a single ledger table; both sides may appear as distinct tasks before reconciliation. Main ledger export still exports internal ledger only.",
+    "Existing import file formats retained; OFX and full manual link tested, not CSV/XLSX, partial/batch/automatic/undo, or real bank data. No live integration.",
+    "No comprehensive audit of all legacy global navigation or account operations; account information refresh after editing within an already-open overlay and export/history cases still require review.",
+    "Preview catalog remains static, demo is in-memory. No official promotion. Screenshots captured, not independently visually inspected."
+  ],
+  "next": "Start from R197-bank-account-workspace.html. Preserve new account overlay and primary ledger architecture; audit cross-account context, account editing refresh, batch and partial reconciliation, unlinked statements, duplicate import, export scope and pending counts. Refine visual details on actual screenshot review before approval. Do not promote official without authorization."
+}

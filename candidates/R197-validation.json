@@ -1,0 +1,164 @@
+[
+  {
+    "case": "rail-controls",
+    "viewport": 1440,
+    "ok": true,
+    "card": 265
+  },
+  {
+    "case": "edit-native",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "account-modal",
+    "viewport": 1440,
+    "ok": true,
+    "width": 960,
+    "height": 760
+  },
+  {
+    "case": "reconcile-modal",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "import-locked",
+    "viewport": 1440,
+    "ok": true,
+    "account": "b1"
+  },
+  {
+    "case": "import-preview",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "import-ledger",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "match-open",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "review-link",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "linked-no-double-count",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "rail-controls",
+    "viewport": 1280,
+    "ok": true,
+    "card": 270
+  },
+  {
+    "case": "edit-native",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "account-modal",
+    "viewport": 1280,
+    "ok": true,
+    "width": 960,
+    "height": 752
+  },
+  {
+    "case": "reconcile-modal",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "import-locked",
+    "viewport": 1280,
+    "ok": true,
+    "account": "b1"
+  },
+  {
+    "case": "import-preview",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "import-ledger",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "match-open",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "review-link",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "linked-no-double-count",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "rail-controls",
+    "viewport": 390,
+    "ok": true,
+    "card": 162
+  },
+  {
+    "case": "edit-native",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "account-modal",
+    "viewport": 390,
+    "ok": true,
+    "width": 390,
+    "height": 844
+  },
+  {
+    "case": "reconcile-modal",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "import-locked",
+    "viewport": 390,
+    "ok": true,
+    "account": "b1"
+  },
+  {
+    "case": "import-preview",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "import-ledger",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "match-open",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "review-link",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "linked-no-double-count",
+    "viewport": 390,
+    "ok": true
+  }
+]

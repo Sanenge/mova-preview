@@ -12,10 +12,10 @@
   "browser_validation": "not run",
   "policy": "This is a preserved cumulative preview; do not replace it with a divergent build. Future candidates must be generated from the authoritative source, carry exact source commit and artifact checksum, and be reviewed before promotion. No real data, backend or credentials.",
   "latest_candidate": {
-    "revision": "R196",
-    "entrypoint": "candidates/R196-bank-rail.html",
-    "manifest": "candidates/R196-manifest.json",
+    "revision": "R197",
+    "entrypoint": "candidates/R197-bank-account-workspace.html",
+    "manifest": "candidates/R197-manifest.json",
     "status": "AWAITING_APPROVAL",
-    "demo_entrypoint": "candidates/R196-bank-rail.html?demo=bancos"
+    "demo_entrypoint": "candidates/R197-bank-account-workspace.html?demo=bancos"
   }
 }
