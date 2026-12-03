@@ -1,0 +1,30 @@
+[
+  {
+    "case": "OFX-preview-account",
+    "ok": true
+  },
+  {
+    "case": "import-rollback",
+    "ok": true
+  },
+  {
+    "case": "OFX-import",
+    "ok": true
+  },
+  {
+    "case": "reimport-duplicate",
+    "ok": true
+  },
+  {
+    "case": "unique-versus-ambiguous",
+    "ok": true
+  },
+  {
+    "case": "link-save-rollback",
+    "ok": true
+  },
+  {
+    "case": "match-guards",
+    "ok": true
+  }
+]

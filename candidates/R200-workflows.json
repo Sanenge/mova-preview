@@ -1,0 +1,34 @@
+[
+  {
+    "case": "batch-suggestions",
+    "ok": true
+  },
+  {
+    "case": "stale-batch-blocked",
+    "ok": true
+  },
+  {
+    "case": "batch-confirmed",
+    "ok": true
+  },
+  {
+    "case": "adjust-rollback",
+    "ok": true
+  },
+  {
+    "case": "adjust-once",
+    "ok": true
+  },
+  {
+    "case": "ignore-with-reason",
+    "ok": true
+  },
+  {
+    "case": "restore-pending",
+    "ok": true
+  },
+  {
+    "case": "export-wizard",
+    "ok": true
+  }
+]

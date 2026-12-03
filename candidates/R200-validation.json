@@ -1,0 +1,122 @@
+[
+  {
+    "case": "unified-table",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "pagination",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "search-both-sources",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "internal-search",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "reverse-match",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "preselected",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "confirmed-once",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "undo-preserves-balance",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "export-scope",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "partial-multiple",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "dedup-account",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "ledger-only",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "unified-table",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "pagination",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "search-both-sources",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "internal-search",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "reverse-match",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "preselected",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "confirmed-once",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "undo-preserves-balance",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "export-scope",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "partial-multiple",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "dedup-account",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "ledger-only",
+    "viewport": 390,
+    "ok": true
+  }
+]

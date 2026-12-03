@@ -1,0 +1,76 @@
+{
+  "revision": "R200",
+  "goal": "Complete operational banking reconciliation with a single work queue, source separation, auditable allocations and period-end verification.",
+  "research": [
+    {
+      "name": "Omie",
+      "url": "https://ajuda.omie.com.br/pt-BR/articles/2495094-conciliacao-bancaria-com-o-extrato-do-banco-integrado-ao-omie",
+      "principle": "Match existing entries or create a missing bank operation explicitly."
+    },
+    {
+      "name": "Conta Azul",
+      "url": "https://ajuda.contaazul.com/hc/pt-br/articles/44330596579469-Concilia%C3%A7%C3%A3o-como-incluir-lan%C3%A7amentos-manuais-sem-apagar-os-atuais",
+      "principle": "Import statement rows independently from internal ledger."
+    },
+    {
+      "name": "Xero",
+      "url": "https://central.xero.com/0/article/Reconcile-your-bank-account",
+      "principle": "Match, create or transfer depending on actual operation; do not duplicate transfer."
+    },
+    {
+      "name": "Microsoft Dynamics Business Central",
+      "url": "https://learn.microsoft.com/en-us/dynamics365/business-central/bank-how-reconcile-bank-accounts-separately",
+      "principle": "Reconcile statements against ledger and explain balance differences by period."
+    }
+  ],
+  "stages": [
+    {
+      "id": "B01",
+      "scope": "One pending workspace, source/status/account, shared filters and pagination",
+      "status": "IMPLEMENTED_TESTED",
+      "acceptance": "Imported and ledger pending rows in one native table; zero duplicate panels; count and pagination reflect both sources."
+    },
+    {
+      "id": "B02",
+      "scope": "Import validation, duplicates and persistence",
+      "status": "PARTIAL",
+      "acceptance": "OFX upload, preview, same-account duplicate, rollback on save failure tested. Still verify OFX BANKID/ACCTID/CURDEF and periods, XLSX/CSV mapping, unique FITID, ambiguous identical rows without ID, source file digest and overlapping extracts."
+    },
+    {
+      "id": "B03",
+      "scope": "Manual allocation and reversal",
+      "status": "IMPLEMENTED_TESTED",
+      "acceptance": "Either side can initiate match; partial, cross-account/sign rejection, over-allocation, confirmation and unlink tested; further test multiple-to-multiple, simultaneous sessions, voided transactions."
+    },
+    {
+      "id": "B04",
+      "scope": "Suggestion and batch review",
+      "status": "IMPLEMENTED_TESTED",
+      "acceptance": "Unique suggestions, ambiguity and stale batch blocked; batch confirmed. No automatic write without user confirmation. Revalidate manual batch UI and configurable matching criteria."
+    },
+    {
+      "id": "B05",
+      "scope": "Unmatched bank record",
+      "status": "PARTIAL",
+      "acceptance": "Native adjustment, rollback, ignore reason and restore tested. Need dedicated choices to settle open payable/receivable, create categorized fee/interest, identify both ends of transfer and record once. Ignore must not certify unexplained differences."
+    },
+    {
+      "id": "B06",
+      "scope": "Statement ending balance and period closure",
+      "status": "OPEN",
+      "acceptance": "Read/verify opening and closing balances and account, distinguish ledger balance vs bank balance, explain timing differences; do not label period reconciled solely by zero pending count. Closing/reopening with permission and evidence."
+    },
+    {
+      "id": "B07",
+      "scope": "Audit and reports",
+      "status": "PARTIAL",
+      "acceptance": "Pending export wizard and scope tested, operation history retained; need atomic durable history, original extract evidence and export file validation."
+    },
+    {
+      "id": "B08",
+      "scope": "Production readiness",
+      "status": "OPEN",
+      "acceptance": "Real anonymized bank statements, central persisted data, authorization, cross-company isolation and concurrency; backups and staged approval."
+    }
+  ]
+}

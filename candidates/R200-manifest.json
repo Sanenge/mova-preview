@@ -1,0 +1,35 @@
+{
+  "revision": "R200",
+  "parent_revision": "R199",
+  "parent_preview_commit": "f0abd85483f3b5b1b9e4b56abe1d55a6a107d13e",
+  "parent_html_sha256": "2d99441bda641c8ff1cf4caaa96ea751b44352289539c1c447d42ca992c670af",
+  "entrypoint": "candidates/R200-bank-reconciliation.html",
+  "demo_entrypoint": "candidates/R200-bank-reconciliation.html?demo=bancos",
+  "sha256": "851d16f69d9ea844ee5ed4a7611ea9fbade2a22d48efe5e91999568fa0d702db",
+  "bytes": 5179410,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "39 assertions across desktop and mobile, 24 UI/data checks, 7 import/integrity checks, 8 workflow checks; final extra patch limited to rollback ignore/restore, workflow tests passed on final file. No uncaught JavaScript errors in tested sessions.",
+  "evidence": [
+    "candidates/R200-validation.json",
+    "candidates/R200-integrity.json",
+    "candidates/R200-workflows.json"
+  ],
+  "audit": "candidates/R200-reconciliation-audit.json",
+  "changes": [
+    "Unified pending work queue in native bank table/cards, shared search, sort and pagination; clear source and status; internal ledger preserved in Todas",
+    "Pending export dataset and scope, no mixed accounting totals",
+    "Reverse match from internal transaction with selected candidate in native manual matcher",
+    "Protect import, adjustment, unlink, ignore/restore mutations on storage failure; report log error separately after import",
+    "Revalidate ambiguous suggested batch at confirmation; keep scoped allocation and sign/value checks"
+  ],
+  "limitations": [
+    "Unmatched bank and MOVA records are distinct pending work items; both can be listed before linkage. Not a combined financial total.",
+    "No proof of statement closing balance or period closure yet, no real accounts or central backend.",
+    "OFX tested with synthetic data, CSV/XLSX and legitimate duplicates without unique IDs remain under audit.",
+    "Adjustment path is only for missing factual operation, not a substitute for settling payable/receivable, transfer or proper categorization.",
+    "History and persistence are local preview; not concurrent production.",
+    "No official promotion."
+  ],
+  "next": "Complete B02, B05, B06 and B07 per audit, then B08. Preserve native UI and unique work queue. Do not promote official without approval."
+}
