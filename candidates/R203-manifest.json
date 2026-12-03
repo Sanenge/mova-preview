@@ -1,0 +1,26 @@
+{
+  "revision": "R203",
+  "parent_revision": "R202",
+  "parent_preview_commit": "5f208b627741ee1a9009eccdb6d08e8ec4961300",
+  "parent_html_sha256": "13134072e1071f83dcc8978059dd44f55ce2a3083fbd428919418a67968b7c7d",
+  "entrypoint": "candidates/R203-import-recovery.html",
+  "demo_entrypoint": "candidates/R203-import-recovery.html?demo=conciliacao",
+  "sha256": "08309e2c7095e60558ec6b03f25ed0107a88e193ae05fd5e9d017c643a6651f5",
+  "bytes": 5219779,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 18,
+  "evidence": [
+    "candidates/R203-validation.json"
+  ],
+  "changes": [
+    "Resume abandoned and partially imported jobs; correct only unresolved rows with reason and real bank reference",
+    "Preserve original fields, correction history and imported IDs; reclassify against current records; optimistic job version guard",
+    "Native review and correction dialogs; rollback tested; desktop and mobile"
+  ],
+  "limitations": [
+    "18 assertions of recovery on R203; previous 60 assertions recorded on R202, not all rerun on R203",
+    "Local storage and demo only; correction evidence is user-declared, no actual source authentication",
+    "No formal closing, backend transaction or cross-session locking"
+  ]
+}

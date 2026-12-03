@@ -1,0 +1,134 @@
+[
+  {
+    "case": "initial-classification",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "resume-uncommitted",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "first-import",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "reason-required",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "original-preserved",
+    "viewport": 1440,
+    "ok": true,
+    "raw": {
+      "date": "2026-02-30",
+      "title": "Data incorreta",
+      "amount": "-20,00",
+      "ref": "R203-B",
+      "source": "CSV"
+    },
+    "normalized": {
+      "date": "2026-11-24",
+      "title": "Data incorreta",
+      "amount": -20,
+      "ref": "R203-B",
+      "source": "CSV"
+    },
+    "status": "valid"
+  },
+  {
+    "case": "weak-id-guard",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "correction-rollback",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "remaining-weak-row",
+    "viewport": 1440,
+    "ok": true,
+    "statuses": [
+      "imported",
+      "valid",
+      "valid",
+      "suspect"
+    ]
+  },
+  {
+    "case": "resume-no-duplicate",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "initial-classification",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "resume-uncommitted",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "first-import",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "reason-required",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "original-preserved",
+    "viewport": 390,
+    "ok": true,
+    "raw": {
+      "date": "2026-02-30",
+      "title": "Data incorreta",
+      "amount": "-20,00",
+      "ref": "R203-B",
+      "source": "CSV"
+    },
+    "normalized": {
+      "date": "2026-11-24",
+      "title": "Data incorreta",
+      "amount": -20,
+      "ref": "R203-B",
+      "source": "CSV"
+    },
+    "status": "valid"
+  },
+  {
+    "case": "weak-id-guard",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "correction-rollback",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "remaining-weak-row",
+    "viewport": 390,
+    "ok": true,
+    "statuses": [
+      "imported",
+      "valid",
+      "valid",
+      "suspect"
+    ]
+  },
+  {
+    "case": "resume-no-duplicate",
+    "viewport": 390,
+    "ok": true
+  }
+]
