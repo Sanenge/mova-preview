@@ -1,0 +1,176 @@
+[
+  {
+    "case": "lab-seed",
+    "viewport": 1440,
+    "ok": true,
+    "balance": 32257.3
+  },
+  {
+    "case": "file-preview",
+    "viewport": 1440,
+    "ok": true,
+    "meta": {
+      "bankId": "341",
+      "account": "12345-0",
+      "branch": "0001",
+      "currency": "BRL",
+      "from": "2026-11-23",
+      "to": "2026-11-26",
+      "closing": 34278.45,
+      "asOf": "2026-11-26"
+    }
+  },
+  {
+    "case": "import-balance",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "methods-menu",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "automatic-proposals",
+    "viewport": 1440,
+    "ok": true,
+    "selected": 3
+  },
+  {
+    "case": "auto-confirmed",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-004",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-005",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-006",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "partial",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-006",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "manual-group-complete",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "CSV-duplicates",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "wrong-account",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "account-no-repeated-list",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "lab-seed",
+    "viewport": 390,
+    "ok": true,
+    "balance": 32257.3
+  },
+  {
+    "case": "file-preview",
+    "viewport": 390,
+    "ok": true,
+    "meta": {
+      "bankId": "341",
+      "account": "12345-0",
+      "branch": "0001",
+      "currency": "BRL",
+      "from": "2026-11-23",
+      "to": "2026-11-26",
+      "closing": 34278.45,
+      "asOf": "2026-11-26"
+    }
+  },
+  {
+    "case": "import-balance",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "methods-menu",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "automatic-proposals",
+    "viewport": 390,
+    "ok": true,
+    "selected": 3
+  },
+  {
+    "case": "auto-confirmed",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-004",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-005",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-006",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "partial",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "direct-manual-MOVA-LAB-006",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "manual-group-complete",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "CSV-duplicates",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "wrong-account",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "account-no-repeated-list",
+    "viewport": 390,
+    "ok": true
+  }
+]

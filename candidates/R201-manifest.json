@@ -1,0 +1,33 @@
+{
+  "revision": "R201",
+  "parent_revision": "R200",
+  "parent_preview_commit": "6859646a7985f408efdfd580a965c8058fb1173d",
+  "parent_html_sha256": "851d16f69d9ea844ee5ed4a7611ea9fbade2a22d48efe5e91999568fa0d702db",
+  "entrypoint": "candidates/R201-bank-reconciliation-lab.html",
+  "demo_entrypoint": "candidates/R201-bank-reconciliation-lab.html?demo=conciliacao",
+  "sha256": "9ba945a4b3daef06e772aab329e2f1f5fa3d6a592053a4ed16c9364fb4ef2b6b",
+  "bytes": 5192949,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "38 checks on final file: desktop/mobile OFX and CSV import, unique suggestions and confirmed automatic batch, manual ambiguous/grouped/partial links, duplicate CSV, incompatible account, manual batch, explicit migration consent and blocking referenced statement rows. No uncaught errors in test sessions.",
+  "evidence": [
+    "candidates/R201-validation.json",
+    "candidates/R201-extra-validation.json"
+  ],
+  "architecture": "candidates/R201-import-architecture.md",
+  "changes": [
+    "Isolated laboratory with 8 statement records and 10 internal movements, OFX and CSV samples",
+    "Single native statement import wizard, account context and OFX metadata",
+    "Prevent accidental migration from ordinary account operations, require consent and block matching references",
+    "Direct manual match, accessible method selection, simplify account reconciliation tab",
+    "Compact statement preview metadata"
+  ],
+  "limitations": [
+    "Automatic suggestions require confirmation; automatic linking under a configured policy is a future stage.",
+    "No full persistent intermediate staging or rejected row retention, no central backend, no period closing.",
+    "OFX identity guards limited to recognized formats; CSV does not carry bank identity. XLSX not independently validated here.",
+    "Statement balance metadata is not yet a formal bank-to-ledger balance verification.",
+    "Demo resets on reload; synthetic files only. Official unchanged."
+  ],
+  "next": "Implement the architecture in R201-import-architecture.md incrementally starting with durable import job/row classification and bidirectional period comparison. Keep R201 as baseline pending approval."
+}
