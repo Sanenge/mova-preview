@@ -1,0 +1,272 @@
+[
+  {
+    "case": "layout",
+    "viewport": 1440,
+    "ok": true,
+    "rect": [
+      960,
+      760
+    ]
+  },
+  {
+    "case": "reconciliation",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "history",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "fixed-shell",
+    "viewport": 1440,
+    "ok": true,
+    "rect": [
+      240,
+      70,
+      960,
+      760
+    ]
+  },
+  {
+    "case": "operations",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "scoped-export",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "return-tab",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "connection-native",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "connection-refresh",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "history-isolation",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "history-lot",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "rail-tab",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "locked-import",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "edit-native",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "edit-return",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "save-refresh",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "layout",
+    "viewport": 1280,
+    "ok": true,
+    "rect": [
+      960,
+      672
+    ]
+  },
+  {
+    "case": "reconciliation",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "history",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "fixed-shell",
+    "viewport": 1280,
+    "ok": true,
+    "rect": [
+      160,
+      24,
+      960,
+      672
+    ]
+  },
+  {
+    "case": "operations",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "scoped-export",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "return-tab",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "connection-native",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "connection-refresh",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "history-isolation",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "history-lot",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "rail-tab",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "locked-import",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "edit-native",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "edit-return",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "save-refresh",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "layout",
+    "viewport": 390,
+    "ok": true,
+    "rect": [
+      390,
+      844
+    ]
+  },
+  {
+    "case": "reconciliation",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "history",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "fixed-shell",
+    "viewport": 390,
+    "ok": true,
+    "rect": [
+      0,
+      0,
+      390,
+      844
+    ]
+  },
+  {
+    "case": "operations",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "scoped-export",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "return-tab",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "connection-native",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "connection-refresh",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "history-isolation",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "history-lot",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "rail-tab",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "locked-import",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "edit-native",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "edit-return",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "save-refresh",
+    "viewport": 390,
+    "ok": true
+  }
+]

@@ -1,0 +1,32 @@
+{
+  "revision": "R198",
+  "parent_revision": "R197",
+  "parent_preview_commit": "a88752f18d39e5668be6085140c823c82320cb19",
+  "parent_html_sha256": "52b9c551839a6bb395cce095e3a651e0c7064f29b7aca46e45a0e0c137c0e04d",
+  "entrypoint": "candidates/R198-bank-account-tabs.html",
+  "demo_entrypoint": "candidates/R198-bank-account-tabs.html?demo=bancos",
+  "sha256": "a724b96a6fda35ffde8acfb6f49973ebe16d6e06c7a32a67c016a9fae7910398",
+  "bytes": 5172693,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "48 browser checks at 1440x900 dark, 1280x720 light, 390x844 light. Account title and three tabs, four data groups, fixed modal geometry, action menu, account-scoped export, local connection config and refresh, account history isolation, file-level detail, progress shortcut, locked statement import and native edit/save refresh. No uncaught JavaScript errors.",
+  "evidence": "candidates/R198-validation.json",
+  "changes": [
+    "Rename account overlay to Conta bancaria",
+    "Fixed identification rail with compact local connection and reconciliation progress cards",
+    "Data, reconciliation, history tabs with separate scrollable content",
+    "Four account data groups using two-column fields",
+    "Account operations menu next to Editar conta, native action dialogs scoped to current account",
+    "Grouped statement history by import lot and account-specific operation log",
+    "Keep modal and active tab after editing or configuring connection; refresh account data"
+  ],
+  "limitations": [
+    "Local simulated connection status, no real bank integration.",
+    "History depends on locally persisted import/operation data and existing log retention.",
+    "Tests validate access to native import/export and history, not every underlying operation, partial/batch/automatic reconciliation or live bank integration.",
+    "Screenshots captured by browser tests but not independently visually inspected.",
+    "The account summary rail and main content both retain core identifying values for context; no ledger duplication.",
+    "Official not promoted."
+  ],
+  "next": "Continue from R198-bank-account-tabs.html. Review screenshot appearance and refine shared patterns as requested. Audit remaining bank reconciliation/import/export and cross-account flows. Preserve native UI and current account scope; promote official only after approval."
+}
