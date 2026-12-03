@@ -1,0 +1,28 @@
+{
+  "revision": "R202",
+  "parent_revision": "R201",
+  "parent_preview_commit": "7eeb4c64e1f63d278c56b722c4aace9fbbf78219",
+  "parent_html_sha256": "9ba945a4b3daef06e772aab329e2f1f5fa3d6a592053a4ed16c9364fb4ef2b6b",
+  "entrypoint": "candidates/R202-import-engine.html",
+  "demo_entrypoint": "candidates/R202-import-engine.html?demo=conciliacao",
+  "sha256": "13134072e1071f83dcc8978059dd44f55ce2a3083fbd428919418a67968b7c7d",
+  "bytes": 5212095,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 60,
+  "evidence": [
+    "candidates/R202-validation.json",
+    "candidates/R202-regression.json",
+    "candidates/R202-regression-extra.json"
+  ],
+  "changes": [
+    "Pure adapter-driven classification core; staged bank import preserving row status and original interpreted fields",
+    "Opt-in strict exact reference/date/amount matching; native review table and history",
+    "Bidirectional period analysis and closing balance comparison"
+  ],
+  "limitations": [
+    "Local storage only; generic adapters tested but not yet connected to other entity screens",
+    "No period certification or closing lock; real files, concurrency and security remain to be homologated",
+    "Raw interpreted fields retained, not original file bytes"
+  ]
+}

@@ -1,0 +1,236 @@
+[
+  {
+    "case": "engine-adapter",
+    "viewport": 1440,
+    "ok": true,
+    "statuses": [
+      "duplicate",
+      "duplicate",
+      "conflict",
+      "conflict",
+      "invalid",
+      "valid"
+    ]
+  },
+  {
+    "case": "statement-identity",
+    "viewport": 1440,
+    "ok": true,
+    "statuses": [
+      "conflict",
+      "conflict",
+      "suspect",
+      "suspect",
+      "valid",
+      "invalid"
+    ]
+  },
+  {
+    "case": "staged-OFX",
+    "viewport": 1440,
+    "ok": true,
+    "rows": 8
+  },
+  {
+    "case": "atomic-import",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "native-menu",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "period-two-sides",
+    "viewport": 1440,
+    "ok": true,
+    "analysis": {
+      "statementCount": 8,
+      "ledgerCount": 10,
+      "statementNet": 427845,
+      "ledgerNet": 225730,
+      "pendingStatement": 8,
+      "pendingLedger": 10,
+      "ignored": 0,
+      "statementIds": [
+        "stmx6xci9nrlou0wa",
+        "stmx6xci9nkp9jh04",
+        "stmx6xci9nf9v6y8k",
+        "stmx6xci9nbxtyqd2",
+        "stmx6xci9nv6bdr0h",
+        "stmx6xci9nd0b378c",
+        "stmx6xci9nbva7w2j",
+        "stmx6xci9n12udkyd"
+      ],
+      "ledgerIds": [
+        "LAB201-T1",
+        "LAB201-T2",
+        "LAB201-T3",
+        "LAB201-T4A",
+        "LAB201-T4B",
+        "LAB201-T5A",
+        "LAB201-T5B",
+        "LAB201-T6A",
+        "LAB201-T6B",
+        "LAB201-T9"
+      ],
+      "opening": 3000000,
+      "closing": 3427845,
+      "expectedClosing": 3225730,
+      "difference": 202115
+    }
+  },
+  {
+    "case": "period-ledger-filter",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "job-history",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "mixed-stage",
+    "viewport": 1440,
+    "ok": true,
+    "statuses": [
+      "conflict",
+      "conflict",
+      "invalid",
+      "suspect",
+      "suspect",
+      "valid",
+      "valid",
+      "duplicate"
+    ]
+  },
+  {
+    "case": "issues-filter",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "strict-auto",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "engine-adapter",
+    "viewport": 390,
+    "ok": true,
+    "statuses": [
+      "duplicate",
+      "duplicate",
+      "conflict",
+      "conflict",
+      "invalid",
+      "valid"
+    ]
+  },
+  {
+    "case": "statement-identity",
+    "viewport": 390,
+    "ok": true,
+    "statuses": [
+      "conflict",
+      "conflict",
+      "suspect",
+      "suspect",
+      "valid",
+      "invalid"
+    ]
+  },
+  {
+    "case": "staged-OFX",
+    "viewport": 390,
+    "ok": true,
+    "rows": 8
+  },
+  {
+    "case": "atomic-import",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "native-menu",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "period-two-sides",
+    "viewport": 390,
+    "ok": true,
+    "analysis": {
+      "statementCount": 8,
+      "ledgerCount": 10,
+      "statementNet": 427845,
+      "ledgerNet": 225730,
+      "pendingStatement": 8,
+      "pendingLedger": 10,
+      "ignored": 0,
+      "statementIds": [
+        "stmx6xcq0vp6roa4x",
+        "stmx6xcq0v1j3w3sh",
+        "stmx6xcq0vi2unqcm",
+        "stmx6xcq0vpgpxuyi",
+        "stmx6xcq0v0pipdtz",
+        "stmx6xcq0v037199v",
+        "stmx6xcq0vkt0lsd5",
+        "stmx6xcq0vil7ger7"
+      ],
+      "ledgerIds": [
+        "LAB201-T1",
+        "LAB201-T2",
+        "LAB201-T3",
+        "LAB201-T4A",
+        "LAB201-T4B",
+        "LAB201-T5A",
+        "LAB201-T5B",
+        "LAB201-T6A",
+        "LAB201-T6B",
+        "LAB201-T9"
+      ],
+      "opening": 3000000,
+      "closing": 3427845,
+      "expectedClosing": 3225730,
+      "difference": 202115
+    }
+  },
+  {
+    "case": "period-ledger-filter",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "job-history",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "mixed-stage",
+    "viewport": 390,
+    "ok": true,
+    "statuses": [
+      "conflict",
+      "conflict",
+      "invalid",
+      "suspect",
+      "suspect",
+      "valid",
+      "valid",
+      "duplicate"
+    ]
+  },
+  {
+    "case": "issues-filter",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "strict-auto",
+    "viewport": 390,
+    "ok": true
+  }
+]

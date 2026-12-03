@@ -1,0 +1,34 @@
+[
+  {
+    "case": "fresh-csv-preview",
+    "ok": true
+  },
+  {
+    "case": "fresh-csv-import",
+    "ok": true
+  },
+  {
+    "case": "manual-batch-choice",
+    "ok": true
+  },
+  {
+    "case": "manual-batch-confirmed",
+    "ok": true
+  },
+  {
+    "case": "manual-direct-ledger",
+    "ok": true
+  },
+  {
+    "case": "migration-consent-required",
+    "ok": true
+  },
+  {
+    "case": "migration-explicit",
+    "ok": true
+  },
+  {
+    "case": "migration-duplicate-blocked",
+    "ok": true
+  }
+]
