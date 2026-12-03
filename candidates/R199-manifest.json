@@ -1,0 +1,38 @@
+{
+  "revision": "R199",
+  "parent_revision": "R198",
+  "parent_preview_commit": "90097e95aee719d8a7ca7834747ff6e19fe42195",
+  "parent_html_sha256": "a724b96a6fda35ffde8acfb6f49973ebe16d6e06c7a32a67c016a9fae7910398",
+  "entrypoint": "candidates/R199-bank-design-system.html",
+  "demo_entrypoint": "candidates/R199-bank-design-system.html?demo=bancos",
+  "sha256": "2d99441bda641c8ff1cf4caaa96ea751b44352289539c1c447d42ca992c670af",
+  "bytes": 5172437,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "reused_components": [
+    "r167Section",
+    "r40KV semantic group",
+    "R185 segmented detail rows",
+    "r182-hero-value",
+    "r175-summary-amount and r175-meter",
+    "work-row and r182-history-list",
+    "r33-file and r36-file",
+    "existing R33/R36 import wizard and R35 reconciliation engine"
+  ],
+  "validation": "33 browser assertions at 1440x900 dark, 1280x720 light and 390x844 light: native row segments and rail, large file area, native wizard and scoped OFX preview, ledger import and manual match without double-counting, reconciled results, history and fixed dimensions. Real screenshots inspected for desktop data and mobile import; no uncaught JS errors.",
+  "evidence": "candidates/R199-validation.json",
+  "changes": [
+    "Remove R198 independent visual rules and enclosing card backgrounds",
+    "Reuse native semantic segmented rows in four approved groups; preserve three tabs and action menu",
+    "Neutral native balance card and separate native connection row and progress card; responsive mobile sequence prioritizes tab content",
+    "Large native file area first in reconciliation, opens existing wizard with selected file; show grouped result and latest reconciled movements only after import",
+    "Preserve main pending ledger, no duplicate posting or separate financial balance"
+  ],
+  "limitations": [
+    "Browser file transfer relies on DataTransfer support; fallback asks user to reselect in the existing wizard.",
+    "Reconciled tab shows five most recent records and a native action to see all; full movement ledger remains on main page.",
+    "OFX/manual end-to-end tested; CSV/XLSX retained, batch/automatic/partial not independently revalidated.",
+    "Local preview and simulated connection only; official code unchanged."
+  ],
+  "next": "Start from R199-bank-design-system.html. Reuse existing component markup and shared tokens, not custom card styling; preserve fixed desktop layout, mobile sequence and native import. Review remaining bank operations and reconciliation audit before official promotion."
+}
