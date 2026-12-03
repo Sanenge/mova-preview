@@ -1,0 +1,660 @@
+[
+  {
+    "case": "demo-isolation",
+    "width": 1440,
+    "ok": true,
+    "accounts": 10
+  },
+  {
+    "case": "rail-all",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)"
+    ]
+  },
+  {
+    "case": "rail-b2",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "b2",
+    "labels": [
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco",
+      "Sicredi"
+    ],
+    "brands": [
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)",
+      "rgb(63, 161, 16)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-9",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "r195-demo-9",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Sicoob",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(0, 54, 65)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-2",
+    "width": 1140,
+    "ok": true,
+    "shown": 6,
+    "full": 6,
+    "active": "r195-demo-2",
+    "labels": [
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco",
+      "Sicredi",
+      "Caixa"
+    ],
+    "brands": [
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)",
+      "rgb(63, 161, 16)",
+      "rgb(0, 92, 169)"
+    ]
+  },
+  {
+    "case": "demo-isolation",
+    "width": 1280,
+    "ok": true,
+    "accounts": 10
+  },
+  {
+    "case": "rail-all",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)"
+    ]
+  },
+  {
+    "case": "rail-b2",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "b2",
+    "labels": [
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco"
+    ],
+    "brands": [
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "Inter"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-9",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "r195-demo-9",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Sicoob",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(0, 54, 65)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-2",
+    "width": 980,
+    "ok": true,
+    "shown": 5,
+    "full": 5,
+    "active": "r195-demo-2",
+    "labels": [
+      "Banco do Brasil",
+      "Nubank",
+      "Inter",
+      "Bradesco",
+      "Sicredi"
+    ],
+    "brands": [
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)",
+      "rgb(255, 122, 0)",
+      "rgb(204, 9, 47)",
+      "rgb(63, 161, 16)"
+    ]
+  },
+  {
+    "case": "demo-isolation",
+    "width": 390,
+    "ok": true,
+    "accounts": 10
+  },
+  {
+    "case": "rail-all",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)"
+    ]
+  },
+  {
+    "case": "rail-b2",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b2",
+    "labels": [
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank"
+    ],
+    "brands": [
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-9",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "r195-demo-9",
+    "labels": [
+      "Saldo total",
+      "Sicoob",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(0, 54, 65)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 358,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(220, 208, 250)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "demo-isolation",
+    "width": 320,
+    "ok": true,
+    "accounts": 10
+  },
+  {
+    "case": "rail-all",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)"
+    ]
+  },
+  {
+    "case": "rail-b2",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b2",
+    "labels": [
+      "Itaú",
+      "Banco do Brasil",
+      "Nubank"
+    ],
+    "brands": [
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)",
+      "rgb(130, 10, 209)"
+    ]
+  },
+  {
+    "case": "rail-b1",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "b1",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "Banco do Brasil"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(248, 220, 0)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-r195-demo-9",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "r195-demo-9",
+    "labels": [
+      "Saldo total",
+      "Sicoob",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(0, 54, 65)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "rail-all",
+    "width": 296,
+    "ok": true,
+    "shown": 3,
+    "full": 3,
+    "active": "all",
+    "labels": [
+      "Saldo total",
+      "Itaú",
+      "C6 Bank"
+    ],
+    "brands": [
+      "rgb(81, 67, 111)",
+      "rgb(236, 112, 0)",
+      "rgb(36, 36, 36)"
+    ]
+  },
+  {
+    "case": "legacy-preserved-and-branded",
+    "ok": true,
+    "accounts": 2
+  },
+  {
+    "case": "demo-no-overwrite",
+    "ok": true,
+    "accounts": 10
+  },
+  {
+    "case": "normal-restored",
+    "ok": true
+  }
+]

@@ -1,0 +1,30 @@
+{
+  "revision": "R196",
+  "parent_revision": "R195",
+  "parent_preview_commit": "1b533f7b95e74d096755c459137601a71e93fa5e",
+  "parent_html_sha256": "cfb7eaade9bd71d535ef7f6703247ac5d94a4509d2aa0f64717ad734bf19604f",
+  "entrypoint": "candidates/R196-bank-rail.html",
+  "demo_entrypoint": "candidates/R196-bank-rail.html?demo=bancos",
+  "sha256": "fa6ccf59bb5e5d63ca929c06477654820ba781fe87672a9f03d725d0436d7aa4",
+  "bytes": 5144916,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "catalog": "candidates/R195-bank-catalog.json (unchanged embedded catalog)",
+  "validation": "37 browser checks: 1440, 1280, 390 and 320 px; five or six full cards desktop, three on tested mobile widths; forward, backward, wrap and multi-card selection; brands/logos in visible cards; preservation of previous bank book and isolated demo; no uncaught errors in tested viewport sequences.",
+  "evidence": "candidates/R196-validation.json",
+  "changes": [
+    "Fit at least five full cards at tested desktop content widths; use as many as space allows and adapt to smaller screens",
+    "Institution commercial name as primary title; logo and brand color on linked cards; account name and number secondary",
+    "Ten example accounts plus total, via separate in-memory banking demo with direct bank route",
+    "Recognize legacy original sample institutions in place without overwriting existing movements or adding accounts to modified books",
+    "Preserve circular click-only directional animation with selected card in second slot and no pencil or arrows"
+  ],
+  "limitations": [
+    "The isolated demo resets on reload and does not modify the prior normal-mode bank book. Normal mode retains actual saved account count.",
+    "Bank records without a matched catalog entry still have neutral fallback; users may link institution in existing edit form.",
+    "Mobile shows three full cards to retain readability. Unusual screen widths and live integrations not exhaustively validated.",
+    "Catalog still a pinned embedded preview snapshot, not a central backend. No official promotion.",
+    "Captured screenshots not separately visually inspected."
+  ],
+  "next": "Start from R196-bank-rail.html; use ?demo=bancos for isolated presentation. Preserve real bank book, catalog branding, streaming slide and desktop density. Continue bank dialogs and reconciliation audit after approval."
+}
