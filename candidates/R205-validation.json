@@ -1,0 +1,122 @@
+[
+  {
+    "case": "locked-source",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "explicit-confirmation",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "partial-review-enabled",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "native-review",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "wrong-account-guard",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "excess-guard",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "atomic-failure",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "partial-atomic-success",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "stale-replay-blocked",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "receipt-atomic-success",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "unlink-preserves-settlement",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "unlinked-existing-settlement-block",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "locked-source",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "explicit-confirmation",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "partial-review-enabled",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "native-review",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "wrong-account-guard",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "excess-guard",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "atomic-failure",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "partial-atomic-success",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "stale-replay-blocked",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "receipt-atomic-success",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "unlink-preserves-settlement",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "unlinked-existing-settlement-block",
+    "viewport": 390,
+    "ok": true
+  }
+]

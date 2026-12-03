@@ -1,0 +1,29 @@
+{
+  "revision": "R205",
+  "parent_revision": "R204",
+  "parent_preview_commit": "32708aca5dc91d0c8c6a495df2bd4f9cfa9c0d9f",
+  "parent_html_sha256": "b9e15cd1323d3d2a8f7059556e947ee7331878e551cf5cfe3f0b71a19d8c63bc",
+  "entrypoint": "candidates/R205-statement-settlements.html",
+  "demo_entrypoint": "candidates/R205-statement-settlements.html?demo=conciliacao",
+  "sha256": "4e32eba7c421e798dcf43c249cf13b69f2e3e70eb134df2e710a3e8b76c19e5b",
+  "bytes": 5236991,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 24,
+  "evidence": "candidates/R205-validation.json",
+  "changes": [
+    "Native payable/receivable settlement initiated from statement reconciliation; account and date locked",
+    "Explicit verification of existing settlements; partial amount and title availability validation",
+    "Persist ledger entries and statement allocations in a single local bankSave, rollback both on failure",
+    "Preserve native review/proof/history; statement origin and audit reference",
+    "Prevent stale replay and new settlement when an originating active settlement is still unlinked"
+  ],
+  "limitations": [
+    "24 assertions on synthetic desktop and mobile scenarios; some draft fields set programmatically in tests. No physical device test or real data.",
+    "Only local persistence; no backend transaction, real authorization or simultaneous session protection.",
+    "Manual confirmation cannot prove absence of an unrelated duplicate. Grouped settlements, extras and discounts use existing engine but not independently retested here.",
+    "Statement reconciliation unlink preserves settlement; actual cancellation remains in financial workflow.",
+    "No formal period close, categorized absent operations, or official promotion."
+  ],
+  "next": "Review missing financial operation classification, transfer pairing and proper categorized entries; implement period closure protections only with auditable backend; keep cumulative DS and validate native flows."
+}
