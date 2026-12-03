@@ -1,0 +1,27 @@
+{
+  "revision": "R206",
+  "parent_revision": "R205",
+  "parent_preview_commit": "494552191cc5c5f4615df2ffbac7b1277c47df60",
+  "parent_html_sha256": "4e32eba7c421e798dcf43c249cf13b69f2e3e70eb134df2e710a3e8b76c19e5b",
+  "entrypoint": "candidates/R206-reconciliation-design.html",
+  "demo_entrypoint": "candidates/R206-reconciliation-design.html?demo=conciliacao",
+  "sha256": "e41105279060f1e584bc5fecee5045a1c48768948b299b8bc542931bd074375b",
+  "bytes": 5251656,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 31,
+  "evidence": "candidates/R206-validation.json",
+  "changes": [
+    "Native R36/R160 import review with essential desktop columns, row detail and reachable pagination; mobile expandable native cards",
+    "Native two-column R182/R185 workspace for manual and reverse matching; identity and hero value, segmented semantic groups, search and candidates",
+    "Move settlement action into accessible toolbar, remove duplicate amount and redundant progress strip, remove nested selected-card surface",
+    "Reuse native grouped rows in suggestion and batch review; preserve reconciliation and settlement functions"
+  ],
+  "limitations": [
+    "31 checks across 1440x900 light, 1280x720 dark and 390x844 light, simulated data. Desktop pagination/scroll geometry verified. Mobile screenshots of matcher after selection reflect scrolling to selected item, not initial view.",
+    "Table may require internal vertical scrolling; extra columns available via record detail.",
+    "Batch layout smoke-tested; settlement execution and all historical screens not rerun in this revision.",
+    "Official unchanged; local preview only, no central backend."
+  ],
+  "next": "User visual approval; continue targeted regression review and missing transaction classification/transfer handling. Reuse existing DS markup and composition, no standalone themes."
+}
