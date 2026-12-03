@@ -1,0 +1,152 @@
+[
+  {
+    "case": "import-exact",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "opening-required",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "wrong-opening",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "ready",
+    "viewport": 1440,
+    "ok": true,
+    "analysis": {
+      "ok": true,
+      "errors": [],
+      "statementCount": 2,
+      "ledgerCount": 2,
+      "pendingStatement": 0,
+      "pendingLedger": 0,
+      "ignored": 0,
+      "statementNet": 7500,
+      "ledgerNet": 7500,
+      "opening": 3000000,
+      "bankOpening": 3000000,
+      "closing": 3007500,
+      "ledgerClosing": 3007500,
+      "bankComputed": 3007500,
+      "difference": 0,
+      "lotIds": [
+        "importmx704tbe0674vf9"
+      ]
+    }
+  },
+  {
+    "case": "write-rollback",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "report-persisted",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "unlinked-legacy-status",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "cross-cutoff",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "over-allocation",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "no-coverage",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "stale-after-change",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "import-exact",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "opening-required",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "wrong-opening",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "ready",
+    "viewport": 390,
+    "ok": true,
+    "analysis": {
+      "ok": true,
+      "errors": [],
+      "statementCount": 2,
+      "ledgerCount": 2,
+      "pendingStatement": 0,
+      "pendingLedger": 0,
+      "ignored": 0,
+      "statementNet": 7500,
+      "ledgerNet": 7500,
+      "opening": 3000000,
+      "bankOpening": 3000000,
+      "closing": 3007500,
+      "ledgerClosing": 3007500,
+      "bankComputed": 3007500,
+      "difference": 0,
+      "lotIds": [
+        "importmx704y387c0ltam"
+      ]
+    }
+  },
+  {
+    "case": "write-rollback",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "report-persisted",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "unlinked-legacy-status",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "cross-cutoff",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "over-allocation",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "no-coverage",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "stale-after-change",
+    "viewport": 390,
+    "ok": true
+  }
+]

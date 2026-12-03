@@ -1,0 +1,29 @@
+{
+  "revision": "R204",
+  "parent_revision": "R203",
+  "parent_preview_commit": "630d1e338ba422a2e09744b64521694112f308a1",
+  "parent_html_sha256": "08309e2c7095e60558ec6b03f25ed0107a88e193ae05fd5e9d017c643a6651f5",
+  "entrypoint": "candidates/R204-bank-period-audit.html",
+  "demo_entrypoint": "candidates/R204-bank-period-audit.html?demo=conciliacao",
+  "sha256": "b9e15cd1323d3d2a8f7059556e947ee7331878e551cf5cfe3f0b71a19d8c63bc",
+  "bytes": 5231957,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "validation": "22 assertions on final file, desktop 1440x900 light and mobile 390x844 dark, real synthetic OFX import with two exact auto links, opening required and mismatch rejected, valid report persisted, rollback on failed save, legacy status without allocation rejected, cutoff, over-allocation, missing coverage, stale report after new internal record; no uncaught JS errors. Screenshot review of both viewports.",
+  "evidence": "candidates/R204-validation.json",
+  "changes": [
+    "Conservative period audit engine with exact cent arithmetic and explicit independent bank opening evidence",
+    "Verify allocations in both directions, account/sign/amount integrity, source coverage, matching OFX identity and date cutoff; reject ignored and unresolved rows",
+    "Persist non-locking period verification evidence, re-evaluate current data and flag changes",
+    "Reuse existing MOVA two-column financial review workspace and native forms/groups",
+    "R204 OFX fixture for controlled positive test; ordinary laboratory retains R201 scenario"
+  ],
+  "limitations": [
+    "No formal accounting close or period lock; snapshot is local comparison evidence, not cryptographic or authenticated certification. Actor unavailable in preview.",
+    "Bank opening balance is independently entered and source attested by user; no real bank validation. Conservative coverage requires exact interval identified OFX; CSV-only, composite statements and transit exceptions not yet eligible.",
+    "Snapshot includes all staged jobs/lots for account, so unrelated import updates can require rechecking.",
+    "R204 OFX corresponds to controlled two-transaction test fixture, not the ordinary R201 laboratory.",
+    "Local persistence and synthetic data only; backend transactions, permission enforcement and multiuser concurrency remain pending. Previous revisions have 78 tests; not all rerun on R204."
+  ],
+  "next": "Implement formal authorized closure/reopening with backend transactional mutation protection, categorized missing financial operations and adapters for other entities. Preserve R204 native workspace and R203 staging recovery. Do not promote official without approval."
+}
