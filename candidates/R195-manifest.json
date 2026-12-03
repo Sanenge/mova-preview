@@ -1,0 +1,41 @@
+{
+  "revision": "R195",
+  "parent_revision": "R194",
+  "parent_preview_commit": "32444d51974924f6c44f5d5ffff311de7d2f27fb",
+  "parent_html_sha256": "195d545c3c1b4fb568ab5a4f5b854b619d60fb8f4d0f2dd3a485794e3095e580",
+  "entrypoint": "candidates/R195-bank-catalog-streaming.html",
+  "sha256": "cfb7eaade9bd71d535ef7f6703247ac5d94a4509d2aa0f64717ad734bf19604f",
+  "bytes": 5141479,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "catalog": {
+    "file": "candidates/R195-bank-catalog.json",
+    "source": "https://github.com/rzmt/logos-bancos-br",
+    "source_revision": "3fe9758efda502a3f1d8318e6bbef0f339ff4ded",
+    "source_hashes": {
+      "data/bancos.json": "73831e7b7e8b7f36f91f249216f51bd6c2c99bbdbd46775cd184c02a93b76984",
+      "data/instituicoes-pix.json": "81f6674aed8daab908c9ad2fc4fff0e0a8281413cd7144ce8e7ef8641b39c6fd"
+    },
+    "institutions": 1068,
+    "institutions_with_logo": 623,
+    "unique_png_assets": 182,
+    "rights": "Logos remain trademarks of their respective owners; identification only. Project MIT license does not cover logos. Review usage rights before production."
+  },
+  "validation": "28 recorded browser checks at 1280x900 dark, 390x844 light and 320x720 dark, plus six directional movement assertions. Eight cards in untouched demo workspace; cyclic neighbors, bank scope, brand colors and loaded logos, search by code, selected bank name/code/ISPB, desktop create and confirm, no uncaught page errors.",
+  "evidence": "candidates/R195-validation.json",
+  "changes": [
+    "Embedded, deduplicated STR and Pix-derived catalog by ISPB; offline assets for 623 institutions",
+    "Use actual bank brand colors and contrasting foreground; default app primary on total card; remove manual color editor",
+    "Real direction-based sliding animation of card positions and sizes, previous visible at left, selected second, further cards at right; click-only and circular; reduced-motion respected",
+    "Seed five additional fictional accounts and movements only in unchanged default demonstration bank book; do not seed other companies",
+    "Searchable native bank picker with logo, code, ISPB and legal name; persist linked ISPB with existing account form; manual fallback for unlisted institutions"
+  ],
+  "limitations": [
+    "Catalog is a pinned embedded snapshot, not a deployed shared database, periodic synchronization or live Open Finance connection",
+    "445 institutions have no embedded logo; generic icon and app-neutral background where unavailable. Colors for major brands manually curated, others sampled; not formal brand guidelines. Trademark usage review before production.",
+    "Existing real/modified bank books are not overwritten or seeded. Use clean browser context to see eight demo cards if existing data is customized.",
+    "No production database or multiuser sync; detail/ledger/proof logo propagation and deeper bank-dialog audit remain pending. Tests include controlled demo save, not banking execution.",
+    "Visual screenshot inspection not independently performed."
+  ],
+  "next": "Start from R195-bank-catalog-streaming.html; keep pinned catalog and offline images, native forms, second-slot circular directional animation and no pencil. Continue detailed review of banking dialogs, statements, reconciliation, and ensure logo propagation and persistent central catalog in official backend after approval. Do not promote official without authorization."
+}

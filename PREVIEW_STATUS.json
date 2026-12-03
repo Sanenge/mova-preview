@@ -12,9 +12,9 @@
   "browser_validation": "not run",
   "policy": "This is a preserved cumulative preview; do not replace it with a divergent build. Future candidates must be generated from the authoritative source, carry exact source commit and artifact checksum, and be reviewed before promotion. No real data, backend or credentials.",
   "latest_candidate": {
-    "revision": "R194",
-    "entrypoint": "candidates/R194-bank-carousel-circular.html",
-    "manifest": "candidates/R194-manifest.json",
+    "revision": "R195",
+    "entrypoint": "candidates/R195-bank-catalog-streaming.html",
+    "manifest": "candidates/R195-manifest.json",
     "status": "AWAITING_APPROVAL"
   }
 }

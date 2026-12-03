@@ -1,0 +1,346 @@
+[
+  {
+    "case": "catalog-demo",
+    "width": 1280,
+    "ok": true,
+    "accounts": 7,
+    "logos": 182
+  },
+  {
+    "case": "scope-all",
+    "width": 1280,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      128,
+      350,
+      474
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 778,
+    "aright": 764
+  },
+  {
+    "case": "brand-images",
+    "width": 1280,
+    "ok": true,
+    "logos": 7
+  },
+  {
+    "case": "scope-b1",
+    "width": 1280,
+    "ok": true,
+    "active": "b1",
+    "previous": "all",
+    "next": "b2",
+    "widths": [
+      128,
+      350,
+      474
+    ],
+    "filter": "none",
+    "scope": "b1",
+    "editor": false,
+    "nextleft": 778,
+    "aright": 764
+  },
+  {
+    "case": "scope-all",
+    "width": 1280,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      128,
+      350,
+      474
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 778,
+    "aright": 764
+  },
+  {
+    "case": "scope-r195-demo-6",
+    "width": 1280,
+    "ok": true,
+    "active": "r195-demo-6",
+    "previous": "r195-demo-5",
+    "next": "all",
+    "widths": [
+      128,
+      350,
+      474
+    ],
+    "filter": "none",
+    "scope": "r195-demo-6",
+    "editor": false,
+    "nextleft": 778,
+    "aright": 764
+  },
+  {
+    "case": "scope-all",
+    "width": 1280,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      128,
+      350,
+      474
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 778,
+    "aright": 764
+  },
+  {
+    "case": "catalog-search",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "form-linked",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "save-linked",
+    "width": 1280,
+    "ok": true
+  },
+  {
+    "case": "catalog-demo",
+    "width": 390,
+    "ok": true,
+    "accounts": 7,
+    "logos": 182
+  },
+  {
+    "case": "scope-all",
+    "width": 390,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      54,
+      224,
+      64
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 310,
+    "aright": 302
+  },
+  {
+    "case": "brand-images",
+    "width": 390,
+    "ok": true,
+    "logos": 7
+  },
+  {
+    "case": "scope-b1",
+    "width": 390,
+    "ok": true,
+    "active": "b1",
+    "previous": "all",
+    "next": "b2",
+    "widths": [
+      54,
+      224,
+      130
+    ],
+    "filter": "none",
+    "scope": "b1",
+    "editor": false,
+    "nextleft": 244,
+    "aright": 236
+  },
+  {
+    "case": "scope-all",
+    "width": 390,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      54,
+      224,
+      64
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 310,
+    "aright": 302
+  },
+  {
+    "case": "scope-r195-demo-6",
+    "width": 390,
+    "ok": true,
+    "active": "r195-demo-6",
+    "previous": "r195-demo-5",
+    "next": "all",
+    "widths": [
+      54,
+      224,
+      64
+    ],
+    "filter": "none",
+    "scope": "r195-demo-6",
+    "editor": false,
+    "nextleft": 310,
+    "aright": 302
+  },
+  {
+    "case": "scope-all",
+    "width": 390,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      54,
+      224,
+      130
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 244,
+    "aright": 236
+  },
+  {
+    "case": "catalog-search",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "form-linked",
+    "width": 390,
+    "ok": true
+  },
+  {
+    "case": "catalog-demo",
+    "width": 320,
+    "ok": true,
+    "accounts": 7,
+    "logos": 182
+  },
+  {
+    "case": "scope-all",
+    "width": 320,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      48,
+      179,
+      53
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 255,
+    "aright": 247
+  },
+  {
+    "case": "brand-images",
+    "width": 320,
+    "ok": true,
+    "logos": 7
+  },
+  {
+    "case": "scope-b1",
+    "width": 320,
+    "ok": true,
+    "active": "b1",
+    "previous": "all",
+    "next": "b2",
+    "widths": [
+      48,
+      179,
+      130
+    ],
+    "filter": "none",
+    "scope": "b1",
+    "editor": false,
+    "nextleft": 178,
+    "aright": 170
+  },
+  {
+    "case": "scope-all",
+    "width": 320,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      48,
+      179,
+      53
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 255,
+    "aright": 247
+  },
+  {
+    "case": "scope-r195-demo-6",
+    "width": 320,
+    "ok": true,
+    "active": "r195-demo-6",
+    "previous": "r195-demo-5",
+    "next": "all",
+    "widths": [
+      48,
+      179,
+      53
+    ],
+    "filter": "none",
+    "scope": "r195-demo-6",
+    "editor": false,
+    "nextleft": 255,
+    "aright": 247
+  },
+  {
+    "case": "scope-all",
+    "width": 320,
+    "ok": true,
+    "active": "all",
+    "previous": "r195-demo-6",
+    "next": "b1",
+    "widths": [
+      48,
+      179,
+      130
+    ],
+    "filter": "none",
+    "scope": "all",
+    "editor": false,
+    "nextleft": 178,
+    "aright": 170
+  },
+  {
+    "case": "catalog-search",
+    "width": 320,
+    "ok": true
+  },
+  {
+    "case": "form-linked",
+    "width": 320,
+    "ok": true
+  }
+]
