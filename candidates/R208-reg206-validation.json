@@ -1,0 +1,167 @@
+[
+  {
+    "case": "review-native",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "pager-visible",
+    "viewport": 1440,
+    "ok": true,
+    "pagerBottom": 691,
+    "bodyBottom": 696,
+    "tableHeight": 188,
+    "scrollHeight": 332,
+    "overflow": "auto"
+  },
+  {
+    "case": "record-details",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "second-page",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "manual-summary",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "manual-selection",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "match-no-double-count",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "reverse-workspace",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "reverse-search",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "reverse-preselect",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "batch-layout",
+    "viewport": 1440,
+    "ok": true
+  },
+  {
+    "case": "review-native",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "pager-visible",
+    "viewport": 1280,
+    "ok": true,
+    "pagerBottom": 605,
+    "bodyBottom": 610,
+    "tableHeight": 188,
+    "scrollHeight": 332,
+    "overflow": "auto"
+  },
+  {
+    "case": "record-details",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "second-page",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "manual-summary",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "manual-selection",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "match-no-double-count",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "reverse-workspace",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "reverse-search",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "reverse-preselect",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "batch-layout",
+    "viewport": 1280,
+    "ok": true
+  },
+  {
+    "case": "review-native",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "second-page",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "manual-summary",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "manual-selection",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "match-no-double-count",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "reverse-workspace",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "reverse-search",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "reverse-preselect",
+    "viewport": 390,
+    "ok": true
+  },
+  {
+    "case": "batch-layout",
+    "viewport": 390,
+    "ok": true
+  }
+]

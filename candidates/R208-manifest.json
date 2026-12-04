@@ -1,0 +1,33 @@
+{
+  "revision": "R208",
+  "parent_revision": "R207",
+  "parent_preview_commit": "06c10e70660aac45ae3654c21a1aa6dd1a38bf99",
+  "parent_html_sha256": "eb56b58e119cc4ecafb918e1ef571f465ed011f82291796087a8188a2f1993fc",
+  "entrypoint": "candidates/R208-import-provenance.html",
+  "demo_entrypoint": "candidates/R208-import-provenance.html?demo=conciliacao",
+  "sha256": "e5db731228206b915011f562ad609bdec7236475c456e7ec5767462c6d21982e",
+  "bytes": 5255486,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 79,
+  "evidence": [
+    "candidates/R208-validation.json",
+    "candidates/R208-extra-validation.json",
+    "candidates/R208-reg207-validation.json",
+    "candidates/R208-reg206-validation.json",
+    "candidates/R208-reg203-validation.json"
+  ],
+  "changes": [
+    "Capture SHA-256 of original bytes and feed same transient snapshot to native OFX/CSV/XLSX readers; persist digest and size with review and import lots.",
+    "Show provenance in native lot detail; historical lots without hash remain supported.",
+    "Block repeated activation and changed file/account during initial asynchronous capture; restore exact job object on failed commit.",
+    "Preserve original row evidence, corrections, account and bank balance through partial recovery. No CSS changes."
+  ],
+  "limitations": [
+    "Offline synthetic checks only. Digest is not bank authentication, tamper-proof audit, or original file archive. Browser crypto availability required.",
+    "Source modular parity, remote durable storage, multiuser permissions and server-side transactions remain pending.",
+    "Race test covers change of file and duplicate activation during capture; not exhaustive concurrency. XLSX tested in desktop.",
+    "Mobile hash field is horizontally scrollable/selectable, not fully visible simultaneously."
+  ],
+  "next": "Continue R208 cumulative. Design controlled server-side original file storage and verification, reusing P05 session and transaction contracts. Preserve native UI and R01; reconcile modular sources before promotion."
+}
