@@ -1,0 +1,29 @@
+{
+  "revision": "R207",
+  "parent_revision": "R206",
+  "parent_preview_commit": "5885af55e019820f4280f0f2ed45d0ccd3daf895",
+  "parent_html_sha256": "e41105279060f1e584bc5fecee5045a1c48768948b299b8bc542931bd074375b",
+  "entrypoint": "candidates/R207-cumulative-finance-integrity.html",
+  "demo_entrypoint": "candidates/R207-cumulative-finance-integrity.html?demo=conciliacao",
+  "sha256": "eb56b58e119cc4ecafb918e1ef571f465ed011f82291796087a8188a2f1993fc",
+  "bytes": 5252818,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 63,
+  "evidence": [
+    "candidates/R207-validation.json",
+    "candidates/R207-reg206-validation.json",
+    "candidates/R207-reg203-validation.json"
+  ],
+  "changes": [
+    "Preserve verified cumulative R206, without modular F03 interface substitution or any style changes.",
+    "Reject OFX with multiple accounts or transaction lists, overlapping/unclosed transaction blocks, and stale selected account/file after initial asynchronous read.",
+    "Exclude voided/cancelled transactions from exact match candidates. Preserve existing granular import recovery and manual reconciliation."
+  ],
+  "limitations": [
+    "Offline candidate, not production or modular source parity. New guard tests cover malformed OFX and exact matching, not every OFX dialect or the selection race.",
+    "No additional visual redesign; no migration of all P01-P05/F01-F03 capabilities.",
+    "Synthetic desktop/mobile tests; full system coverage not claimed."
+  ],
+  "next": "Continue cumulative R207, preserve R206 UX; selectively reconcile canonical source and production services without replacing interface."
+}
