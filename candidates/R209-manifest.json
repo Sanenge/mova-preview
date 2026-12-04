@@ -1,0 +1,32 @@
+{
+  "revision": "R209",
+  "parent_revision": "R208",
+  "parent_preview_commit": "b1e1f78b02029192395369d574c1185463ee0cf0",
+  "parent_html_sha256": "e5db731228206b915011f562ad609bdec7236475c456e7ec5767462c6d21982e",
+  "entrypoint": "candidates/R209-source-verification.html",
+  "demo_entrypoint": "candidates/R209-source-verification.html?demo=conciliacao",
+  "sha256": "3b7e5257c33f1c46843f2433f4846d4a1869ba6be969b11e878944f36b8da212",
+  "bytes": 5257401,
+  "status": "AWAITING_APPROVAL",
+  "official_changed": false,
+  "tests_passed": 89,
+  "evidence": [
+    "candidates/R209-validation.json",
+    "candidates/R209-reg208-validation.json",
+    "candidates/R209-reg208-extra-validation.json",
+    "candidates/R209-reg207-validation.json",
+    "candidates/R209-reg206-validation.json",
+    "candidates/R209-reg203-validation.json"
+  ],
+  "changes": [
+    "Native import history action compares a selected file with stored original SHA-256 and byte count, without changing financial data.",
+    "Protects against stale verification results when user selects another file; old lots remain supported without retroactive verification.",
+    "No CSS changes, no modular interface substitution."
+  ],
+  "limitations": [
+    "Offline synthetic data. Hash comparison does not authenticate the bank and is not an archive.",
+    "Full remote persistence, identity, modular UI parity and production approval pending.",
+    "Mobile screenshot shows existing narrow footer label in resume action; not a new layout redesign."
+  ],
+  "next": "Continue cumulative R209, integrate only validated server archive/finance operations when staging is approved, preserving native UI and R01."
+}

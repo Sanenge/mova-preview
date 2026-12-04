@@ -1,0 +1,55 @@
+{
+  "sha256": "3b7e5257c33f1c46843f2433f4846d4a1869ba6be969b11e878944f36b8da212",
+  "checks": [
+    {
+      "viewport": 1440,
+      "case": "identical-renamed-file-no-mutation",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "same-size-modified-file-no-mutation",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "different-size-file-rejected",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "stale-read-cannot-overwrite-result",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "legacy-lot-not-retroactively-verified",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "identical-renamed-file-no-mutation",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "same-size-modified-file-no-mutation",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "different-size-file-rejected",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "stale-read-cannot-overwrite-result",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "legacy-lot-not-retroactively-verified",
+      "ok": true
+    }
+  ]
+}

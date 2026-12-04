@@ -1,0 +1,75 @@
+{
+  "sha256": "3b7e5257c33f1c46843f2433f4846d4a1869ba6be969b11e878944f36b8da212",
+  "checks": [
+    {
+      "viewport": 1440,
+      "case": "multiple-accounts",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "multiple-lists",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "unclosed-transaction",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "orphan-close",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "exact-engine-rejects-voided",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "native-review-preserved",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "valid-import-no-cash-change",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "multiple-accounts",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "multiple-lists",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "unclosed-transaction",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "orphan-close",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "exact-engine-rejects-voided",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "native-review-preserved",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "valid-import-no-cash-change",
+      "ok": true
+    }
+  ]
+}

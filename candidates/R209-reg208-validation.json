@@ -1,0 +1,75 @@
+{
+  "sha256": "3b7e5257c33f1c46843f2433f4846d4a1869ba6be969b11e878944f36b8da212",
+  "checks": [
+    {
+      "viewport": 1440,
+      "case": "ofx-byte-digest",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "lot-provenance-and-balance",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "csv-exact-bytes",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "rollback-exact-job",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "partial-and-source-persisted",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "history-shows-digest",
+      "ok": true
+    },
+    {
+      "viewport": 1440,
+      "case": "recovery-keeps-lineage",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "ofx-byte-digest",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "lot-provenance-and-balance",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "csv-exact-bytes",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "rollback-exact-job",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "partial-and-source-persisted",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "history-shows-digest",
+      "ok": true
+    },
+    {
+      "viewport": 390,
+      "case": "recovery-keeps-lineage",
+      "ok": true
+    }
+  ]
+}

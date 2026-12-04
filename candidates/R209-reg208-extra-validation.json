@@ -1,0 +1,10 @@
+[
+  {
+    "case": "selection-race-and-double-click",
+    "ok": true
+  },
+  {
+    "case": "xlsx-original-byte-digest",
+    "ok": true
+  }
+]
